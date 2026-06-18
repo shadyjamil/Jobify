@@ -1,0 +1,11 @@
+G:\رابعة الترم الثاني\Graduation\Jobify_Project\Jobify.Domain\bin\Debug\net8.0\Jobify.Domain.deps.json
+G:\رابعة الترم الثاني\Graduation\Jobify_Project\Jobify.Domain\bin\Debug\net8.0\Jobify.Domain.dll
+G:\رابعة الترم الثاني\Graduation\Jobify_Project\Jobify.Domain\bin\Debug\net8.0\Jobify.Domain.pdb
+G:\رابعة الترم الثاني\Graduation\Jobify_Project\Jobify.Domain\obj\Debug\net8.0\Jobify.Domain.GeneratedMSBuildEditorConfig.editorconfig
+G:\رابعة الترم الثاني\Graduation\Jobify_Project\Jobify.Domain\obj\Debug\net8.0\Jobify.Domain.AssemblyInfoInputs.cache
+G:\رابعة الترم الثاني\Graduation\Jobify_Project\Jobify.Domain\obj\Debug\net8.0\Jobify.Domain.AssemblyInfo.cs
+G:\رابعة الترم الثاني\Graduation\Jobify_Project\Jobify.Domain\obj\Debug\net8.0\Jobify.Domain.csproj.CoreCompileInputs.cache
+G:\رابعة الترم الثاني\Graduation\Jobify_Project\Jobify.Domain\obj\Debug\net8.0\Jobify.Domain.dll
+G:\رابعة الترم الثاني\Graduation\Jobify_Project\Jobify.Domain\obj\Debug\net8.0\refint\Jobify.Domain.dll
+G:\رابعة الترم الثاني\Graduation\Jobify_Project\Jobify.Domain\obj\Debug\net8.0\Jobify.Domain.pdb
+G:\رابعة الترم الثاني\Graduation\Jobify_Project\Jobify.Domain\obj\Debug\net8.0\ref\Jobify.Domain.dll

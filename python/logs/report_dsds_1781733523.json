@@ -1,0 +1,165 @@
+{
+  "candidate": "dsds",
+  "field": "sdsds",
+  "summary": {
+    "avg_correctness": 0.0,
+    "avg_field_relevance": 0.0,
+    "avg_stress": 10.0,
+    "avg_attention": 50.0,
+    "avg_teamwork": null,
+    "avg_positive_reactions": 0.0,
+    "avg_negative_reactions": 0.0,
+    "final_score": 23.5,
+    "verdict": "Weak — Not recommended"
+  },
+  "details": [
+    {
+      "question": "Can you explain the difference between supervised and unsupervised learning, and provide examples of when you would use each approach?",
+      "answer": "shdf sdjfh",
+      "attention": 50,
+      "emotion": "neutral",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 0,
+        "field_relevance": 0,
+        "stress_assessment": "low - stress level at 10% suggests candidate was calm, but this did not translate to answer quality; the incoherent response despite low stress indicates lack of knowledge rather than nervousness",
+        "face_language_assessment": "neutral expression with direct eye contact suggests attempt to appear confident, but coupled with attention level of only 50% indicates mental disengagement or inability to formulate response",
+        "reaction_assessment": "50% attention level during answer delivery reveals significant cognitive disconnect; direct eye contact may be compensatory behavior masking lack of understanding; overall reactions indicate candidate lacks foundational knowledge in this area",
+        "teamwork_score": null,
+        "teamwork_notes": null,
+        "strengths": [
+          "Maintained direct eye contact",
+          "Displayed low stress levels under questioning"
+        ],
+        "improvements": [
+          "Must develop fundamental understanding of supervised vs unsupervised learning concepts",
+          "Need to study labeled/unlabeled data distinctions, classification, regression, and clustering",
+          "Should practice articulating technical concepts clearly",
+          "Improve engagement and focus during technical discussions (attention was only 50%)"
+        ],
+        "brief_feedback": "The answer was completely incoherent and failed to address any aspect of the question. No expected keywords were present, and the response shows no understanding of basic machine learning concepts. The low attention level (50%) suggests disengagement, possibly due to unfamiliarity with the topic. Fundamental study of machine learning basics is required.",
+        "stress_level": 10,
+        "question_type": "technical"
+      }
+    },
+    {
+      "question": "What is your approach to handling missing data in a dataset? Describe at least three techniques you would consider.",
+      "answer": "asdfkhhjd ds fhjsd s d fds",
+      "attention": 50,
+      "emotion": "neutral",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 0,
+        "field_relevance": 0,
+        "stress_assessment": "low - stress level at 10% suggests candidate was calm, but this did not translate to a quality answer; the poor response appears unrelated to stress",
+        "face_language_assessment": "neutral facial expression with direct eye contact suggests physical composure, but does not indicate engagement with the technical content",
+        "reaction_assessment": "50% attention level combined with nonsensical answer reveals severe lack of confidence and/or knowledge; candidate may have disengaged or lacks understanding of the question entirely",
+        "teamwork_score": null,
+        "teamwork_notes": null,
+        "strengths": [],
+        "improvements": [
+          "Provide a coherent, structured answer addressing the actual question about missing data techniques",
+          "Demonstrate knowledge of basic data handling approaches such as deletion, imputation, or interpolation",
+          "Engage more actively with the question - 50% attention level is insufficient",
+          "If unfamiliar with the topic, acknowledge gaps and discuss logical approaches rather than providing unintelligible text"
+        ],
+        "brief_feedback": "The answer is completely unintelligible and shows no understanding of missing data handling techniques. No relevant keywords or concepts were mentioned. Despite low stress and direct eye contact, the 50% attention level and nonsensical response suggest either complete unfamiliarity with the topic or disengagement from the interview process.",
+        "stress_level": 10,
+        "question_type": "technical"
+      }
+    },
+    {
+      "question": "How would you evaluate the performance of a classification model? What metrics would you use and why?",
+      "answer": "hskdf sdf lsd fds",
+      "attention": 50,
+      "emotion": "neutral",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 0,
+        "field_relevance": 0,
+        "stress_assessment": "low - 10% stress level suggests candidate was not anxious, but the extremely poor answer quality indicates lack of knowledge rather than stress interference",
+        "face_language_assessment": "neutral expression with direct eye contact suggests the candidate may have been attempting to appear confident, but this does not align with the incoherent answer provided",
+        "reaction_assessment": "50% attention level combined with nonsensical answer reveals significant lack of engagement and preparation; direct eye contact appears performative rather than genuine confidence in the subject matter",
+        "teamwork_score": null,
+        "teamwork_notes": null,
+        "strengths": [
+          "Maintained direct eye contact during response",
+          "Low stress levels indicate composure under pressure"
+        ],
+        "improvements": [
+          "Answer completely lacks technical content - no mention of any evaluation metrics (accuracy, precision, recall, F1-score, ROC-AUC, confusion matrix)",
+          "Response appears to be random characters rather than coherent technical explanation",
+          "No demonstration of understanding classification model evaluation concepts",
+          "Failed to address business context or trade-offs between different metrics",
+          "Did not mention considerations for imbalanced datasets or cross-validation",
+          "Need to significantly improve fundamental knowledge of machine learning evaluation techniques"
+        ],
+        "brief_feedback": "The answer is completely inadequate and shows no understanding of classification model evaluation. The response consists of incoherent text with zero relevant technical content. Despite maintaining composure and eye contact, the candidate failed to demonstrate any knowledge of essential metrics like precision, recall, F1-score, or ROC-AUC. This indicates a fundamental gap in machine learning knowledge that requires substantial study and preparation.",
+        "stress_level": 10,
+        "question_type": "technical"
+      }
+    },
+    {
+      "question": "Tell me about a time when you had to work with a difficult team member on a project. How did you handle the situation, and what was the outcome?",
+      "answer": "ghhj",
+      "attention": 50,
+      "emotion": "neutral",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 0,
+        "field_relevance": 0,
+        "stress_assessment": "low stress but critically low engagement - 10% stress with 50% attention suggests disengagement or lack of preparation rather than nervousness",
+        "face_language_assessment": "neutral expression with direct eye contact but no emotional engagement - lacks the warmth and expressiveness expected when discussing interpersonal situations",
+        "reaction_assessment": "low attention level (50%) combined with non-answer reveals significant lack of confidence, preparation, or interest in the question - appears disconnected from interview process",
+        "teamwork_score": 0,
+        "teamwork_notes": "No demonstration of teamwork ability - answer 'ghhj' provides zero evidence of collaboration skills, conflict resolution, empathy, communication, or any teamwork competency",
+        "strengths": [],
+        "improvements": [
+          "Provide an actual response using the STAR method (Situation, Task, Action, Result) to structure behavioral answers",
+          "Demonstrate active listening by addressing the specific question about working with a difficult team member",
+          "Show preparation by having 2-3 relevant examples ready for common behavioral questions",
+          "Increase engagement and attention during the interview process",
+          "Practice articulating conflict resolution approaches and lessons learned from challenging team situations"
+        ],
+        "brief_feedback": "The response 'ghhj' is not a valid answer. This behavioral question requires a specific example demonstrating how you handle interpersonal conflict. Please provide a real situation where you worked with a challenging colleague, what actions you took to address it professionally, and what you learned from the experience.",
+        "stress_level": 10,
+        "question_type": "behavioral"
+      }
+    },
+    {
+      "question": "Describe a situation where you were under significant pressure to meet a tight deadline. How did you prioritize your tasks and manage stress?",
+      "answer": "hghgh",
+      "attention": 50,
+      "emotion": "neutral",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 0,
+        "field_relevance": 0,
+        "stress_assessment": "low stress (10%), but appears disengaged; low attention (50%) suggests lack of preparation or effort rather than stress impact",
+        "face_language_assessment": "neutral expression with direct eye contact shows no engagement or enthusiasm; lacks the emotional intelligence expected when discussing pressure situations",
+        "reaction_assessment": "direct eye contact may indicate some confidence, but combined with minimal attention and nonsensical answer reveals lack of genuine preparation or understanding of the question",
+        "teamwork_score": null,
+        "teamwork_notes": null,
+        "strengths": [
+          "Maintained direct eye contact",
+          "Low stress levels during interview"
+        ],
+        "improvements": [
+          "Provide a complete, structured answer using the STAR method (Situation, Task, Action, Result)",
+          "Demonstrate actual examples from professional experience showing prioritization frameworks",
+          "Explain specific stress management techniques used under pressure",
+          "Show reflection and learning from past deadline-driven situations",
+          "Engage more fully with the interview process (current attention at only 50%)"
+        ],
+        "brief_feedback": "The response 'hghgh' is not a valid answer. This behavioral question requires a structured example demonstrating pressure management, prioritization skills, and professional maturity. Please provide a real scenario with specific actions taken and measurable outcomes.",
+        "stress_level": 10,
+        "question_type": "behavioral"
+      }
+    }
+  ]
+}

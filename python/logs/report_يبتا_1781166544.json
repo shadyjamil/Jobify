@@ -1,0 +1,178 @@
+{
+  "candidate": "يبتا",
+  "field": "يبي",
+  "summary": {
+    "avg_correctness": 77.4,
+    "avg_field_relevance": 87.0,
+    "avg_stress": 0.0,
+    "avg_attention": 95.0,
+    "avg_teamwork": 55.0,
+    "avg_positive_reactions": 0.0,
+    "avg_negative_reactions": 0.0,
+    "final_score": 84.0,
+    "verdict": "Excellent — Highly qualified"
+  },
+  "details": [
+    {
+      "question": "Can you explain the difference between supervised and unsupervised learning, and provide examples of algorithms for each?",
+      "answer": "Supervised Learning: Learns from labeled data (inputs with known outputs) to make predictions or classifications. Examples: Linear Regression, Logistic Regression, Decision Trees.\n\nUnsupervised Learning: Learns from unlabeled data to discover patterns, groups, or relationships. Examples: K-Means Clustering, Hierarchical Clustering, PCA.\n\nKey Difference: Supervised learning uses labeled data, while unsupervised learning works with unlabeled data.",
+      "attention": 95,
+      "emotion": "neutral",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 85,
+        "field_relevance": 90,
+        "stress_assessment": "low - zero stress level indicates calm composure, answer quality is clear and well-structured",
+        "face_language_assessment": "neutral expression with direct eye contact suggests confidence and engagement, appropriate for technical discussion",
+        "reaction_assessment": "95% attention level and direct eye contact reveal strong confidence and clear understanding of the topic, no hesitation indicators",
+        "teamwork_score": null,
+        "teamwork_notes": null,
+        "strengths": [
+          "Clear distinction between supervised and unsupervised learning with accurate definitions",
+          "Good selection of relevant algorithm examples for both categories",
+          "Concise and well-structured answer covering key concepts",
+          "Mentioned important algorithms like Decision Trees, K-Means, and PCA"
+        ],
+        "improvements": [
+          "Could elaborate on classification vs regression as subcategories of supervised learning",
+          "Missing mention of dimensionality reduction as a key unsupervised learning task beyond just PCA",
+          "Could include additional common algorithms like SVMs or neural networks for supervised learning",
+          "Would benefit from brief real-world application examples to demonstrate practical understanding"
+        ],
+        "brief_feedback": "Strong technical answer demonstrating solid understanding of machine learning fundamentals. The candidate clearly differentiated both paradigms with appropriate examples and showed confidence through excellent behavioral indicators. Minor enhancement would be adding more depth on task types and broader algorithm coverage.",
+        "stress_level": 0,
+        "question_type": "technical"
+      }
+    },
+    {
+      "question": "What is overfitting in machine learning models, and what techniques would you use to prevent it?",
+      "answer": "Overfitting happens when a model learns the training data too well, including noise, so it performs poorly on new/unseen data.\n\nTo prevent it: use train/test split + cross-validation, regularization (L1/L2), and reduce model complexity.",
+      "attention": 95,
+      "emotion": "neutral",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 75,
+        "field_relevance": 85,
+        "stress_assessment": "low - 0% stress level indicates excellent composure, which contributed to a clear and structured answer",
+        "face_language_assessment": "neutral expression with direct eye contact demonstrates professional demeanor and confidence in the subject matter",
+        "reaction_assessment": "95% attention level and direct eye contact reveal strong engagement and confidence in the answer, suggesting solid understanding of the core concept",
+        "teamwork_score": null,
+        "teamwork_notes": null,
+        "strengths": [
+          "Accurate definition of overfitting with clear explanation of the core problem",
+          "Mentioned key prevention techniques: cross-validation, regularization (L1/L2), and model complexity reduction",
+          "Structured answer with good logical flow from problem to solutions",
+          "Excellent non-verbal communication with high attention and low stress"
+        ],
+        "improvements": [
+          "Could mention additional techniques like dropout, early stopping, and data augmentation",
+          "Could elaborate on ensemble methods as an advanced prevention strategy",
+          "Could provide a brief practical example to demonstrate deeper understanding",
+          "Could mention the importance of increasing training data when feasible"
+        ],
+        "brief_feedback": "Strong foundational understanding of overfitting with correct definition and solid prevention techniques. The answer covers the essentials well but could be enhanced by mentioning dropout, early stopping, and data augmentation. Excellent composure and engagement throughout the response.",
+        "stress_level": 0,
+        "question_type": "technical"
+      }
+    },
+    {
+      "question": "How would you evaluate the performance of a classification model? What metrics would you use and why?",
+      "answer": "Evaluate a classification model using a confusion matrix to understand TP, TN, FP, FN.\n\nKey metrics: Accuracy (overall correctness), Precision (avoid false positives), Recall (avoid false negatives), and F1-score (balance between precision & recall).\n\nUse ROC-AUC to measure model performance across different thresholds, especially for imbalanced data.",
+      "attention": 95,
+      "emotion": "neutral",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 85,
+        "field_relevance": 90,
+        "stress_assessment": "low - 0% stress level indicates excellent composure, which positively contributed to a clear and well-structured answer",
+        "face_language_assessment": "neutral expression with direct eye contact suggests confidence and professionalism, appropriate for technical discussion",
+        "reaction_assessment": "95% attention level and direct eye contact demonstrate strong engagement and confidence in the subject matter, indicating solid understanding of classification metrics",
+        "teamwork_score": null,
+        "teamwork_notes": null,
+        "strengths": [
+          "Covered all major evaluation metrics: confusion matrix, accuracy, precision, recall, F1-score, and ROC-AUC",
+          "Demonstrated understanding of when to use specific metrics (e.g., ROC-AUC for imbalanced data)",
+          "Clear explanation of the purpose of each metric",
+          "Mentioned key concepts like TP, TN, FP, FN and threshold-independent evaluation"
+        ],
+        "improvements": [
+          "Could elaborate on context-dependent metric selection (e.g., when accuracy is misleading for imbalanced datasets)",
+          "Missing discussion of business context and cost considerations for false positives vs false negatives",
+          "Could mention additional metrics like precision-recall curves or class-specific performance analysis",
+          "Would benefit from providing a practical example to illustrate metric selection"
+        ],
+        "brief_feedback": "Strong technical answer covering all essential classification metrics with appropriate understanding of their applications. The candidate demonstrated excellent composure and engagement. To improve, consider elaborating on context-dependent metric selection and providing real-world examples of when certain metrics are preferred over others.",
+        "stress_level": 0,
+        "question_type": "technical"
+      }
+    },
+    {
+      "question": "Tell me about a time when you had to collaborate with a cross-functional team (engineers, product managers, business stakeholders) on a data science project. How did you ensure everyone was aligned?",
+      "answer": "In a cross-functional data science project, I worked closely with engineers, PMs, and stakeholders by first aligning on clear business goals and success metrics.\n\nI ensured alignment through regular standups, shared documentation, and translating technical findings into business-friendly insights.",
+      "attention": 95,
+      "emotion": "neutral",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 70,
+        "field_relevance": 85,
+        "stress_assessment": "low - 0% stress level indicates comfort, though answer lacks depth which may suggest surface-level preparation rather than deep reflection",
+        "face_language_assessment": "Neutral expression with direct eye contact shows confidence and professional composure, though lack of emotional variation may indicate rehearsed response rather than genuine recollection",
+        "reaction_assessment": "High attention level (95%) and direct eye contact demonstrate strong engagement and confidence, suggesting candidate is comfortable with collaboration topics but may be providing prepared talking points",
+        "teamwork_score": 65,
+        "teamwork_notes": "Candidate demonstrates awareness of key collaboration elements (alignment, documentation, translation of technical concepts) but provides limited specific examples. Mentions regular standups and shared documentation which are positive signals. However, lacks concrete examples of conflict resolution, active listening scenarios, or adaptation based on feedback. No mention of empathy for different roles or how they handled differing perspectives from stakeholders vs engineers.",
+        "strengths": [
+          "Clear understanding of the importance of translating technical findings into business language",
+          "Recognizes need for regular communication touchpoints and documentation",
+          "Demonstrates awareness of aligning on business goals and success metrics upfront",
+          "Professional demeanor with strong eye contact and attention throughout response"
+        ],
+        "improvements": [
+          "Provide specific concrete example with context (project name, team size, actual challenge faced)",
+          "Include details about how you handled disagreements or conflicting priorities between stakeholders",
+          "Demonstrate active listening by sharing a specific instance where you adapted your approach based on feedback",
+          "Show empathy and understanding of different role perspectives with real examples",
+          "Elaborate on methods used beyond 'regular standups' - what made your collaboration effective?"
+        ],
+        "brief_feedback": "Good foundational understanding of cross-functional collaboration principles, but answer lacks the specificity and depth expected for a behavioral question. Use the STAR method to provide a concrete example with measurable outcomes and challenges overcome.",
+        "stress_level": 0,
+        "question_type": "behavioral"
+      }
+    },
+    {
+      "question": "Describe a situation where your machine learning model failed to meet expectations or faced significant challenges in production. How did you handle the pressure and what steps did you take to resolve it?",
+      "answer": "In production, the model underperformed due to data drift, where real user data differed from training data, causing low accuracy.\n\nI handled pressure by quickly monitoring logs, identifying drift, and temporarily rolling back to the previous stable version.\n\nThen I retrained the model with updated data, added drift detection, and improved validation before redeployment.",
+      "attention": 95,
+      "emotion": "neutral",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 72,
+        "field_relevance": 85,
+        "stress_assessment": "low - no visible stress (0%) which is positive; answer quality is good but could be more comprehensive with stakeholder communication details",
+        "face_language_assessment": "neutral expression with direct eye contact shows confidence and composure; appropriate demeanor for discussing a production failure without defensiveness",
+        "reaction_assessment": "high attention level (95%) and direct eye contact indicate strong confidence and ownership of the situation; no signs of evasiveness or discomfort when discussing failure",
+        "teamwork_score": 45,
+        "teamwork_notes": "Limited mention of teamwork - answer focused primarily on individual technical actions (monitoring, identifying, retraining). No mention of collaboration with team members, communication with stakeholders, coordination with DevOps/engineering, or how they managed expectations across teams during the incident. The rollback and redeployment suggest team involvement but this wasn't explicitly addressed.",
+        "strengths": [
+          "Clearly identified the root cause (data drift) with technical accuracy",
+          "Demonstrated systematic problem-solving approach: monitor → identify → rollback → retrain → improve",
+          "Showed proactive prevention mindset by adding drift detection for future incidents",
+          "Remained calm under pressure as evidenced by neutral demeanor and structured response"
+        ],
+        "improvements": [
+          "Should elaborate on stakeholder communication and how expectations were managed during the incident",
+          "Missing details about collaboration with cross-functional teams (DevOps, product, business stakeholders)",
+          "Could strengthen by discussing lessons learned and specific improvements to prevent similar issues",
+          "Should mention how the incident response was documented or how the team's processes were updated"
+        ],
+        "brief_feedback": "Strong technical response demonstrating problem-solving skills and composure under pressure. The candidate identified data drift correctly and took appropriate corrective actions. However, the answer would be significantly stronger with explicit mention of team collaboration, stakeholder communication, and how pressure was managed across the organization - not just technically but interpersonally. For a behavioral question, more emphasis on the human/team dynamics would better demonstrate handling pressure in a production environment.",
+        "stress_level": 0,
+        "question_type": "behavioral"
+      }
+    }
+  ]
+}

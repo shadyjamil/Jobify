@@ -1,0 +1,173 @@
+{
+  "candidate": "Keroles Melad",
+  "field": "Software Engineering",
+  "summary": {
+    "avg_correctness": 41.0,
+    "avg_field_relevance": 71.0,
+    "avg_stress": 0.0,
+    "avg_attention": 75.0,
+    "avg_teamwork": 40.0,
+    "avg_positive_reactions": 0.0,
+    "avg_negative_reactions": 0.0,
+    "final_score": 62.5,
+    "verdict": "Acceptable — Needs development"
+  },
+  "details": [
+    {
+      "question": "Explain the difference between SQL and NoSQL databases. When would you choose one over the other for a software project?",
+      "answer": "sql data base is normal",
+      "attention": 75,
+      "emotion": "neutral",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 5,
+        "field_relevance": 10,
+        "stress_assessment": "low - 0% stress level, but minimal effort shown in answer quality suggests possible lack of preparation or knowledge rather than anxiety",
+        "face_language_assessment": "neutral expression with direct eye contact indicates presence but lack of engagement; no visible enthusiasm or confidence in the response",
+        "reaction_assessment": "direct eye contact with neutral expression suggests the candidate may not recognize the inadequacy of their answer; lack of elaboration or self-correction reveals very low confidence in the subject matter or unfamiliarity with the topic",
+        "teamwork_score": null,
+        "teamwork_notes": null,
+        "strengths": [
+          "Maintained direct eye contact during response",
+          "Showed low stress levels indicating composure under interview conditions"
+        ],
+        "improvements": [
+          "Demonstrate fundamental understanding of SQL vs NoSQL concepts including relational models, schemas, ACID properties, and scalability differences",
+          "Provide structured answers with examples and use cases rather than single-phrase responses",
+          "Study core database concepts including when to use SQL (structured data, complex transactions) vs NoSQL (flexible schemas, horizontal scaling)",
+          "Practice elaborating on technical topics with relevant keywords and real-world application scenarios"
+        ],
+        "brief_feedback": "The answer demonstrates insufficient knowledge of database fundamentals. 'SQL database is normal' does not address any aspect of the question regarding differences between SQL and NoSQL or selection criteria. Critical concepts like relational models, schemas, ACID compliance, scalability, and use cases were completely missing. This is a fundamental software engineering topic requiring significant study and preparation.",
+        "stress_level": 0,
+        "question_type": "technical"
+      }
+    },
+    {
+      "question": "What is the time complexity of common operations (insert, delete, search) in a Binary Search Tree, and how does it differ in a balanced vs unbalanced tree?",
+      "answer": "1. Balanced BST ($O(\\log n)$)In a balanced tree, the height is kept as small as possible by enforcing a structure where the left and right subtrees of every node differ in height by at most 1 (or a specific factor).The Math: The height of a perfectly balanced tree with $n$ nodes is bounded by $\\log_2(n)$.The Reality: Every time you make a decision to go left or right, you eliminate roughly half of the remaining nodes from the search space. This binary division leads to highly efficient $O(\\log n)$ performance for search, insertion, and deletion.",
+      "attention": 75,
+      "emotion": "neutral",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 55,
+        "field_relevance": 85,
+        "stress_assessment": "low - zero stress level with good attention indicates comfort, though answer incompleteness suggests possible knowledge gaps rather than stress-induced performance issues",
+        "face_language_assessment": "neutral expression with direct eye contact shows confidence and engagement, though 75% attention level suggests minor distraction or cognitive processing during explanation",
+        "reaction_assessment": "direct eye contact and low stress suggest reasonable confidence in the material presented, but the incomplete answer indicates the candidate may not recognize what's missing from their response",
+        "teamwork_score": null,
+        "teamwork_notes": null,
+        "strengths": [
+          "Correctly explained O(log n) complexity for balanced BST with clear mathematical reasoning",
+          "Demonstrated understanding of why balanced trees achieve logarithmic performance through binary division concept",
+          "Used precise technical language and mathematical notation appropriately"
+        ],
+        "improvements": [
+          "Failed to address unbalanced BST complexity - the critical O(n) worst case when tree becomes skewed was completely omitted",
+          "Did not mention specific balanced tree implementations (AVL, Red-Black) that were expected keywords",
+          "Missing comparison between average case vs worst case scenarios, which was central to the question's 'how does it differ' component",
+          "Should have discussed the degenerate case where BST becomes like a linked list"
+        ],
+        "brief_feedback": "Strong explanation of balanced BST complexity with good mathematical intuition, but answer is incomplete as it only addresses half the question. The unbalanced tree scenario and worst-case O(n) complexity were entirely omitted, which is a critical gap since the question specifically asked about the difference between balanced and unbalanced trees.",
+        "stress_level": 0,
+        "question_type": "technical"
+      }
+    },
+    {
+      "question": "Describe the concept of RESTful APIs and explain what makes an API truly RESTful. What are the main HTTP methods used and their purposes?",
+      "answer": "A RESTful API is an API that follows the principles of REST (Representational State Transfer), an architectural style introduced by Roy Fielding. REST is commonly used for building web services that allow applications to communicate over HTTP in a simple, scalable, and standardized way.",
+      "attention": 75,
+      "emotion": "neutral",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 35,
+        "field_relevance": 90,
+        "stress_assessment": "low - 0% stress level indicates composure, but the incomplete answer suggests possible knowledge gaps rather than stress-induced performance issues",
+        "face_language_assessment": "neutral expression with direct eye contact shows confidence in delivery, though the 75% attention level suggests some distraction or mental searching for additional details",
+        "reaction_assessment": "direct eye contact and neutral demeanor suggest the candidate believes their answer is sufficient, potentially indicating they don't recognize the gaps in their response - this may reflect incomplete preparation rather than lack of confidence",
+        "teamwork_score": null,
+        "teamwork_notes": null,
+        "strengths": [
+          "Correctly identified REST as Representational State Transfer and attributed it to Roy Fielding",
+          "Accurately described REST as an architectural style for web services",
+          "Mentioned key characteristics: HTTP-based, simple, scalable, and standardized"
+        ],
+        "improvements": [
+          "Failed to mention any HTTP methods (GET, POST, PUT, DELETE, PATCH) which was a core part of the question",
+          "Did not discuss key REST principles: statelessness, client-server separation, cacheability, uniform interface",
+          "Missing explanation of resources, endpoints, and resource-based URLs",
+          "No discussion of idempotency or CRUD operations mapping to HTTP methods",
+          "Answer is incomplete - appears to have stopped mid-explanation without covering what makes an API 'truly RESTful'"
+        ],
+        "brief_feedback": "The candidate demonstrates basic familiarity with REST concepts and provided an accurate introduction, but the answer is critically incomplete. The question explicitly asked for HTTP methods and their purposes, which were not addressed at all. Key REST principles like statelessness, idempotency, and the uniform interface were also omitted. The candidate should provide more comprehensive answers that fully address all parts of multi-faceted questions.",
+        "stress_level": 0,
+        "question_type": "technical"
+      }
+    },
+    {
+      "question": "Tell me about a time when you had a disagreement with a team member about a technical approach or implementation. How did you handle it, and what was the outcome?",
+      "answer": "One situation that stands out was during a backend project where our team was building a REST API for a web application. I disagreed with another developer about how we should handle database access and performance optimization.\n\nHe wanted to write complex SQL queries directly inside the controller logic because it seemed faster to implement in the short term. I believed we should use a cleaner layered architecture with a repository/service pattern and proper ORM usage, even if it took slightly more time initially",
+      "attention": 75,
+      "emotion": "neutral",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 45,
+        "field_relevance": 85,
+        "stress_assessment": "low - candidate appears calm with 0% stress, though 75% attention suggests possible distraction or incomplete engagement, which may have affected the completeness of the answer",
+        "face_language_assessment": "neutral facial expression with direct eye contact indicates composure and honesty, though lack of expressive variation might suggest the candidate is being somewhat rehearsed or not fully emotionally engaged with the story",
+        "reaction_assessment": "direct eye contact shows confidence in the technical stance taken, but the moderate attention level (75%) combined with neutral affect suggests the candidate may not be fully invested in demonstrating the collaborative aspects of conflict resolution",
+        "teamwork_score": 40,
+        "teamwork_notes": "Answer demonstrates technical conviction but lacks critical teamwork elements. Candidate focused primarily on stating their position (layered architecture vs direct SQL) but did not describe: (1) how they listened to or validated the teammate's concerns, (2) the actual conversation or dialogue that took place, (3) what compromise or solution was reached, (4) the ultimate outcome or results, (5) what they learned from the experience, or (6) how the professional relationship was maintained. The response reads more as a technical disagreement setup than a demonstration of collaborative conflict resolution.",
+        "strengths": [
+          "Clear articulation of the technical disagreement with specific details (REST API, database access patterns, repository/service pattern)",
+          "Demonstrated technical knowledge and concern for long-term code quality over short-term convenience",
+          "Maintained composure and low stress when discussing a potentially contentious situation"
+        ],
+        "improvements": [
+          "Complete the story - the answer cuts off without describing the resolution, outcome, or lessons learned, which are the most important parts for a behavioral question",
+          "Demonstrate active listening by explaining the teammate's reasoning and concerns in more depth, showing empathy for their perspective",
+          "Describe the actual conflict resolution process - how the discussion unfolded, what compromise was reached, or how a decision was made",
+          "Include measurable outcomes or results that validated the approach taken or lessons learned from the experience"
+        ],
+        "brief_feedback": "The answer starts with a relevant technical scenario but is incomplete, ending abruptly without the resolution or outcome. While you clearly stated your technical position, the response lacks demonstration of key conflict resolution skills like active listening, finding compromise, and maintaining relationships. Focus on completing the STAR format (Situation, Task, Action, Result) and emphasizing the collaborative process rather than just the technical disagreement.",
+        "stress_level": 0,
+        "question_type": "behavioral"
+      }
+    },
+    {
+      "question": "Describe a situation where you were working on multiple high-priority tasks with tight deadlines. How did you manage your time and communicate with stakeholders about progress and priorities?",
+      "answer": "One example was during a project where I was simultaneously handling three high-priority responsibilities:\n\nfixing critical backend API bugs reported by QA\ncompleting a new feature that had a strict release deadline\nand supporting deployment preparation for staging and production\n\nAll of these tasks were time-sensitive and involved different stakeholders, including developers, QA engineers, and the project manager.",
+      "attention": 75,
+      "emotion": "neutral",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 65,
+        "field_relevance": 85,
+        "stress_assessment": "low - candidate appears calm with 0% stress level, which is positive, though 75% attention suggests mild distraction; answer quality is moderate as the response sets up context well but lacks resolution and demonstration of key competencies",
+        "face_language_assessment": "neutral expression with direct eye contact suggests basic confidence and honesty, but lack of positive affect or enthusiasm may indicate either comfort under pressure or incomplete engagement with the question's depth",
+        "reaction_assessment": "direct eye contact paired with low stress demonstrates baseline confidence, but the neutral expression throughout and 75% attention level suggest the candidate may not be fully connecting emotionally with the experience or recognizing the opportunity to showcase problem-solving depth",
+        "teamwork_score": 40,
+        "teamwork_notes": "Limited demonstration of teamwork competencies - candidate mentions multiple stakeholders (developers, QA, project manager) but provides no concrete examples of collaboration, communication strategies, or how they coordinated with team members. No evidence of proactive stakeholder communication, negotiation, or collaborative problem-solving presented in the response.",
+        "strengths": [
+          "Clearly identified a relevant multi-tasking scenario with concrete technical responsibilities (API bugs, feature development, deployment support)",
+          "Demonstrated understanding of different stakeholder groups and their competing priorities",
+          "Maintained composure under pressure as evidenced by low stress levels and direct communication style"
+        ],
+        "improvements": [
+          "Complete the STAR format - the answer stops after Situation/Task without describing Actions taken or Results achieved",
+          "Provide specific examples of HOW time was managed (prioritization framework used, time-blocking, task breakdown strategies)",
+          "Describe concrete communication examples: what was communicated, to whom, when, and what outcomes resulted",
+          "Include metrics or tangible results (all tasks completed? trade-offs made? stakeholder satisfaction?)",
+          "Demonstrate reflection and lessons learned to show growth mindset"
+        ],
+        "brief_feedback": "You've identified a strong relevant scenario with multiple competing priorities, which is exactly what the question asks for. However, your answer is incomplete - you've set up the situation but haven't explained HOW you managed your time or communicated with stakeholders. Add specific actions you took (prioritization methods, communication strategies, tools used) and the results you achieved. This will transform your answer from a scenario description into a compelling demonstration of your capabilities.",
+        "stress_level": 0,
+        "question_type": "behavioral"
+      }
+    }
+  ]
+}

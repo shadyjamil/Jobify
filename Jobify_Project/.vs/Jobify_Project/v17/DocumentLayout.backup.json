@@ -1,0 +1,245 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\Graduation\\Jobify_Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{52B9E487-5BED-499C-A36C-22BF3C805553}|Jobify_Project\\Jobify_Project.csproj|g:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\graduation\\jobify_project\\jobify_project\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52B9E487-5BED-499C-A36C-22BF3C805553}|Jobify_Project\\Jobify_Project.csproj|solutionrelative:jobify_project\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{269BC38E-B710-428F-944D-03FD454A27FF}|Jobify.Infrastructure\\Jobify.Infrastructure.csproj|g:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\graduation\\jobify_project\\jobify.infrastructure\\migrations\\20260317200345_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{269BC38E-B710-428F-944D-03FD454A27FF}|Jobify.Infrastructure\\Jobify.Infrastructure.csproj|solutionrelative:jobify.infrastructure\\migrations\\20260317200345_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52B9E487-5BED-499C-A36C-22BF3C805553}|Jobify_Project\\Jobify_Project.csproj|g:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\graduation\\jobify_project\\jobify_project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52B9E487-5BED-499C-A36C-22BF3C805553}|Jobify_Project\\Jobify_Project.csproj|solutionrelative:jobify_project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8C802A-7E1A-4E4F-B4BE-568E84FBF6F3}|Jobify.Application\\Jobify.Application.csproj|g:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\graduation\\jobify_project\\jobify.application\\common\\behaviours\\validationbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8C802A-7E1A-4E4F-B4BE-568E84FBF6F3}|Jobify.Application\\Jobify.Application.csproj|solutionrelative:jobify.application\\common\\behaviours\\validationbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8C802A-7E1A-4E4F-B4BE-568E84FBF6F3}|Jobify.Application\\Jobify.Application.csproj|g:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\graduation\\jobify_project\\jobify.application\\features\\analyzer\\commands\\analyzecvcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8C802A-7E1A-4E4F-B4BE-568E84FBF6F3}|Jobify.Application\\Jobify.Application.csproj|solutionrelative:jobify.application\\features\\analyzer\\commands\\analyzecvcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8C802A-7E1A-4E4F-B4BE-568E84FBF6F3}|Jobify.Application\\Jobify.Application.csproj|g:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\graduation\\jobify_project\\jobify.application\\features\\cvs\\commands\\updatecvcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8C802A-7E1A-4E4F-B4BE-568E84FBF6F3}|Jobify.Application\\Jobify.Application.csproj|solutionrelative:jobify.application\\features\\cvs\\commands\\updatecvcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8C802A-7E1A-4E4F-B4BE-568E84FBF6F3}|Jobify.Application\\Jobify.Application.csproj|g:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\graduation\\jobify_project\\jobify.application\\features\\cvs\\commands\\updatecvcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8C802A-7E1A-4E4F-B4BE-568E84FBF6F3}|Jobify.Application\\Jobify.Application.csproj|solutionrelative:jobify.application\\features\\cvs\\commands\\updatecvcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52B9E487-5BED-499C-A36C-22BF3C805553}|Jobify_Project\\Jobify_Project.csproj|g:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\graduation\\jobify_project\\jobify_project\\middleware\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52B9E487-5BED-499C-A36C-22BF3C805553}|Jobify_Project\\Jobify_Project.csproj|solutionrelative:jobify_project\\middleware\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52B9E487-5BED-499C-A36C-22BF3C805553}|Jobify_Project\\Jobify_Project.csproj|g:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\graduation\\jobify_project\\jobify_project\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{52B9E487-5BED-499C-A36C-22BF3C805553}|Jobify_Project\\Jobify_Project.csproj|solutionrelative:jobify_project\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52B9E487-5BED-499C-A36C-22BF3C805553}|Jobify_Project\\Jobify_Project.csproj|g:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\graduation\\jobify_project\\jobify_project\\extensions\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52B9E487-5BED-499C-A36C-22BF3C805553}|Jobify_Project\\Jobify_Project.csproj|solutionrelative:jobify_project\\extensions\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52B9E487-5BED-499C-A36C-22BF3C805553}|Jobify_Project\\Jobify_Project.csproj|g:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\graduation\\jobify_project\\jobify_project\\controllers\\networkcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52B9E487-5BED-499C-A36C-22BF3C805553}|Jobify_Project\\Jobify_Project.csproj|solutionrelative:jobify_project\\controllers\\networkcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52B9E487-5BED-499C-A36C-22BF3C805553}|Jobify_Project\\Jobify_Project.csproj|g:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\graduation\\jobify_project\\jobify_project\\controllers\\interviewcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52B9E487-5BED-499C-A36C-22BF3C805553}|Jobify_Project\\Jobify_Project.csproj|solutionrelative:jobify_project\\controllers\\interviewcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52B9E487-5BED-499C-A36C-22BF3C805553}|Jobify_Project\\Jobify_Project.csproj|g:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\graduation\\jobify_project\\jobify_project\\controllers\\analyzercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52B9E487-5BED-499C-A36C-22BF3C805553}|Jobify_Project\\Jobify_Project.csproj|solutionrelative:jobify_project\\controllers\\analyzercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52B9E487-5BED-499C-A36C-22BF3C805553}|Jobify_Project\\Jobify_Project.csproj|g:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\graduation\\jobify_project\\jobify_project\\controllers\\cvcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52B9E487-5BED-499C-A36C-22BF3C805553}|Jobify_Project\\Jobify_Project.csproj|solutionrelative:jobify_project\\controllers\\cvcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20260317200345_InitialCreate.cs",
+              "DocumentMoniker": "G:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\Graduation\\Jobify_Project\\Jobify.Infrastructure\\Migrations\\20260317200345_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Jobify.Infrastructure\\Migrations\\20260317200345_InitialCreate.cs",
+              "ToolTip": "G:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\Graduation\\Jobify_Project\\Jobify.Infrastructure\\Migrations\\20260317200345_InitialCreate.cs",
+              "RelativeToolTip": "Jobify.Infrastructure\\Migrations\\20260317200345_InitialCreate.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAUwDMAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T20:03:45.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AnalyzeCVCommandHandler.cs",
+              "DocumentMoniker": "G:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\Graduation\\Jobify_Project\\Jobify.Application\\Features\\Analyzer\\Commands\\AnalyzeCVCommandHandler.cs",
+              "RelativeDocumentMoniker": "Jobify.Application\\Features\\Analyzer\\Commands\\AnalyzeCVCommandHandler.cs",
+              "ToolTip": "G:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\Graduation\\Jobify_Project\\Jobify.Application\\Features\\Analyzer\\Commands\\AnalyzeCVCommandHandler.cs",
+              "RelativeToolTip": "Jobify.Application\\Features\\Analyzer\\Commands\\AnalyzeCVCommandHandler.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAUwBQAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T19:39:22.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UpdateCVCommandHandler.cs",
+              "DocumentMoniker": "G:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\Graduation\\Jobify_Project\\Jobify.Application\\Features\\CVs\\Commands\\UpdateCVCommandHandler.cs",
+              "RelativeDocumentMoniker": "Jobify.Application\\Features\\CVs\\Commands\\UpdateCVCommandHandler.cs",
+              "ToolTip": "G:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\Graduation\\Jobify_Project\\Jobify.Application\\Features\\CVs\\Commands\\UpdateCVCommandHandler.cs",
+              "RelativeToolTip": "Jobify.Application\\Features\\CVs\\Commands\\UpdateCVCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T19:38:15.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UpdateCVCommand.cs",
+              "DocumentMoniker": "G:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\Graduation\\Jobify_Project\\Jobify.Application\\Features\\CVs\\Commands\\UpdateCVCommand.cs",
+              "RelativeDocumentMoniker": "Jobify.Application\\Features\\CVs\\Commands\\UpdateCVCommand.cs",
+              "ToolTip": "G:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\Graduation\\Jobify_Project\\Jobify.Application\\Features\\CVs\\Commands\\UpdateCVCommand.cs",
+              "RelativeToolTip": "Jobify.Application\\Features\\CVs\\Commands\\UpdateCVCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T19:38:11.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "G:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\Graduation\\Jobify_Project\\Jobify_Project\\Program.cs",
+              "RelativeDocumentMoniker": "Jobify_Project\\Program.cs",
+              "ToolTip": "G:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\Graduation\\Jobify_Project\\Jobify_Project\\Program.cs",
+              "RelativeToolTip": "Jobify_Project\\Program.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAUwBkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T19:14:59.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "G:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\Graduation\\Jobify_Project\\Jobify_Project\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Jobify_Project\\Controllers\\AuthController.cs",
+              "ToolTip": "G:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\Graduation\\Jobify_Project\\Jobify_Project\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Jobify_Project\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAqwC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T18:08:48.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ValidationBehavior.cs",
+              "DocumentMoniker": "G:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\Graduation\\Jobify_Project\\Jobify.Application\\Common\\Behaviours\\ValidationBehavior.cs",
+              "RelativeDocumentMoniker": "Jobify.Application\\Common\\Behaviours\\ValidationBehavior.cs",
+              "ToolTip": "G:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\Graduation\\Jobify_Project\\Jobify.Application\\Common\\Behaviours\\ValidationBehavior.cs",
+              "RelativeToolTip": "Jobify.Application\\Common\\Behaviours\\ValidationBehavior.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T19:41:22.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ExceptionHandlingMiddleware.cs",
+              "DocumentMoniker": "G:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\Graduation\\Jobify_Project\\Jobify_Project\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "RelativeDocumentMoniker": "Jobify_Project\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "ToolTip": "G:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\Graduation\\Jobify_Project\\Jobify_Project\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "RelativeToolTip": "Jobify_Project\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T19:36:14.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "G:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\Graduation\\Jobify_Project\\Jobify_Project\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Jobify_Project\\appsettings.Development.json",
+              "ToolTip": "G:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\Graduation\\Jobify_Project\\Jobify_Project\\appsettings.Development.json",
+              "RelativeToolTip": "Jobify_Project\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAEBawA8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-17T19:23:25.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ServiceRegistration.cs",
+              "DocumentMoniker": "G:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\Graduation\\Jobify_Project\\Jobify_Project\\Extensions\\ServiceRegistration.cs",
+              "RelativeDocumentMoniker": "Jobify_Project\\Extensions\\ServiceRegistration.cs",
+              "ToolTip": "G:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\Graduation\\Jobify_Project\\Jobify_Project\\Extensions\\ServiceRegistration.cs",
+              "RelativeToolTip": "Jobify_Project\\Extensions\\ServiceRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T19:07:55.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "NetworkController.cs",
+              "DocumentMoniker": "G:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\Graduation\\Jobify_Project\\Jobify_Project\\Controllers\\NetworkController.cs",
+              "RelativeDocumentMoniker": "Jobify_Project\\Controllers\\NetworkController.cs",
+              "ToolTip": "G:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\Graduation\\Jobify_Project\\Jobify_Project\\Controllers\\NetworkController.cs",
+              "RelativeToolTip": "Jobify_Project\\Controllers\\NetworkController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T19:04:40.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "InterviewController.cs",
+              "DocumentMoniker": "G:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\Graduation\\Jobify_Project\\Jobify_Project\\Controllers\\InterviewController.cs",
+              "RelativeDocumentMoniker": "Jobify_Project\\Controllers\\InterviewController.cs",
+              "ToolTip": "G:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\Graduation\\Jobify_Project\\Jobify_Project\\Controllers\\InterviewController.cs",
+              "RelativeToolTip": "Jobify_Project\\Controllers\\InterviewController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T19:02:17.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AnalyzerController.cs",
+              "DocumentMoniker": "G:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\Graduation\\Jobify_Project\\Jobify_Project\\Controllers\\AnalyzerController.cs",
+              "RelativeDocumentMoniker": "Jobify_Project\\Controllers\\AnalyzerController.cs",
+              "ToolTip": "G:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\Graduation\\Jobify_Project\\Jobify_Project\\Controllers\\AnalyzerController.cs",
+              "RelativeToolTip": "Jobify_Project\\Controllers\\AnalyzerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T19:00:34.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CVController.cs",
+              "DocumentMoniker": "G:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\Graduation\\Jobify_Project\\Jobify_Project\\Controllers\\CVController.cs",
+              "RelativeDocumentMoniker": "Jobify_Project\\Controllers\\CVController.cs",
+              "ToolTip": "G:\\\u0631\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0631\u0645 \u0627\u0644\u062B\u0627\u0646\u064A\\Graduation\\Jobify_Project\\Jobify_Project\\Controllers\\CVController.cs",
+              "RelativeToolTip": "Jobify_Project\\Controllers\\CVController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T18:57:14.736Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

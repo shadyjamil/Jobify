@@ -1,0 +1,178 @@
+{
+  "candidate": "Keroles Melad",
+  "field": "BackEnd Developer",
+  "summary": {
+    "avg_correctness": 49.4,
+    "avg_field_relevance": 79.0,
+    "avg_stress": 10.0,
+    "avg_attention": 50.0,
+    "avg_teamwork": 52.5,
+    "avg_positive_reactions": 0.0,
+    "avg_negative_reactions": 0.0,
+    "final_score": 61.8,
+    "verdict": "Acceptable — Needs development"
+  },
+  "details": [
+    {
+      "question": "Explain the differences between SQL and NoSQL databases. When would you choose one over the other for a backend system?",
+      "answer": "SQL and NoSQL are two major categories of databases used in backend systems, and each is designed for different types of applications and data requirements.\n\nSQL Databases\n\nSQL databases are relational databases that store data in tables with rows and columns.",
+      "attention": 50,
+      "emotion": "neutral",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 25,
+        "field_relevance": 60,
+        "stress_assessment": "low - stress level at 10% suggests candidate was comfortable, but 50% attention level indicates possible lack of engagement or preparation, which negatively impacted answer completeness",
+        "face_language_assessment": "neutral expression with direct eye contact shows basic professionalism, but lack of animation or enthusiasm combined with low attention suggests the candidate may have been uncertain or underprepared for the question",
+        "reaction_assessment": "direct eye contact is positive, but the combination of neutral expression and only 50% attention level reveals limited confidence in the subject matter - the candidate appears to lack deep engagement with the topic",
+        "teamwork_score": null,
+        "teamwork_notes": null,
+        "strengths": [
+          "Correctly identified SQL databases as relational with table-based structure",
+          "Demonstrated basic understanding of database categorization",
+          "Maintained composure with low stress levels"
+        ],
+        "improvements": [
+          "Answer was severely incomplete - missing critical concepts like ACID properties, schema flexibility, scalability differences (horizontal vs vertical)",
+          "Did not address NoSQL characteristics at all despite mentioning it in the opening",
+          "Failed to discuss use case scenarios or when to choose one over the other, which was explicitly requested",
+          "Need to provide more comprehensive answers with concrete examples",
+          "Should improve engagement and attention during technical discussions - 50% attention is concerning"
+        ],
+        "brief_feedback": "The answer started appropriately but was incomplete, covering only the basic definition of SQL databases. Critical elements were missing: NoSQL characteristics, ACID compliance, scalability models, schema differences, and use case comparisons. The low attention level (50%) suggests lack of preparation or engagement. For a backend developer role, a more comprehensive and complete answer is expected on this fundamental topic.",
+        "stress_level": 10,
+        "question_type": "technical"
+      }
+    },
+    {
+      "question": "How would you design a RESTful API for a user management system? What HTTP methods and status codes would you use for CRUD operations?",
+      "answer": "Designing a RESTful API for a user management system involves creating clear resource-based endpoints, using proper HTTP methods, returning meaningful status codes, and following REST principles such as statelessness and consistency.",
+      "attention": 50,
+      "emotion": "neutral",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 35,
+        "field_relevance": 70,
+        "stress_assessment": "low - stress level at 10% indicates candidate is calm, but low attention (50%) suggests lack of engagement or focus, which negatively impacted answer depth",
+        "face_language_assessment": "neutral facial expression with direct eye contact shows baseline professionalism, but combined with low attention suggests the candidate may be disengaged or providing a rehearsed, surface-level response without deep technical thinking",
+        "reaction_assessment": "direct eye contact demonstrates some confidence, but the shallow answer paired with 50% attention reveals lack of true confidence in the material or insufficient preparation on REST API design specifics",
+        "teamwork_score": null,
+        "teamwork_notes": null,
+        "strengths": [
+          "Correctly identified REST principles like statelessness and consistency",
+          "Understood the resource-based nature of RESTful design",
+          "Mentioned the need for meaningful status codes and proper HTTP methods"
+        ],
+        "improvements": [
+          "Did not specify any concrete HTTP methods (GET, POST, PUT, PATCH, DELETE)",
+          "Failed to mention any specific status codes (200, 201, 204, 400, 404, 500)",
+          "No endpoint structure examples provided (e.g., /users, /users/{id})",
+          "Lacked concrete CRUD operation mappings",
+          "Answer was too high-level without technical implementation details",
+          "Should provide specific examples rather than generic principles"
+        ],
+        "brief_feedback": "The answer demonstrates awareness of REST principles but lacks critical technical specifics. No HTTP methods, status codes, or endpoint structures were mentioned despite being core to the question. The response reads as theoretical knowledge without practical implementation experience. Focus on providing concrete examples and specific technical details in future responses.",
+        "stress_level": 10,
+        "question_type": "technical"
+      }
+    },
+    {
+      "question": "What strategies would you implement to optimize the performance of a slow database query in production?",
+      "answer": "Optimizing a slow database query in production requires a systematic approach because the root cause can come from many areas such as indexing, query design, schema structure, locking, or infrastructure limitations.\n\nMy approach would typically involve identifying the bottleneck first, then optimizing in layers rather than guessing.",
+      "attention": 50,
+      "emotion": "neutral",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 45,
+        "field_relevance": 75,
+        "stress_assessment": "low - stress level at 10% indicates calm delivery, but 50% attention level suggests possible disengagement or lack of deep focus, which may have contributed to incomplete answer",
+        "face_language_assessment": "neutral expression with direct eye contact shows professionalism and baseline confidence, though neutrality may indicate uncertainty about diving into technical specifics",
+        "reaction_assessment": "direct eye contact suggests willingness to engage, but combined with 50% attention and high-level response reveals potential uncertainty about specific implementation details or practical experience gaps",
+        "teamwork_score": null,
+        "teamwork_notes": null,
+        "strengths": [
+          "Demonstrates systematic problem-solving approach by emphasizing identification before optimization",
+          "Shows awareness that performance issues have multiple potential root causes",
+          "Mentions key areas including indexing, query design, schema structure, locking, and infrastructure"
+        ],
+        "improvements": [
+          "Answer lacks concrete technical details and actionable strategies - no mention of execution plans, EXPLAIN/ANALYZE commands, or specific optimization techniques",
+          "Missing critical keywords: caching layers (Redis/Memcached), N+1 problem, pagination, connection pooling, JOIN optimization, denormalization strategies",
+          "No discussion of practical tools or techniques for production monitoring and query analysis",
+          "Should provide specific examples or real-world scenarios demonstrating hands-on experience with query optimization"
+        ],
+        "brief_feedback": "Candidate shows good conceptual understanding of the problem space and mentions relevant factors, but the answer remains too high-level for a backend developer role. The response lacks specific technical strategies, tools, and implementation details expected from someone with practical database optimization experience. The 50% attention level may indicate difficulty focusing on technical depth.",
+        "stress_level": 10,
+        "question_type": "technical"
+      }
+    },
+    {
+      "question": "Tell me about a time when you had to collaborate with frontend developers or other team members on a project where there was a significant technical disagreement. How did you handle it?",
+      "answer": "One situation I remember well was during a web application project where I was working closely with frontend developers on a dashboard feature that displayed real-time analytics data.\n\nThe disagreement was mainly about how the frontend should retrieve and update the data. The frontend team wanted the API to return a very large, fully aggregated response in a single request to simplify the UI implementation. From the backend perspective, I was concerned that this approach would create performance issues, larger payload sizes, slower response times, and scalability problems as the amount of data grew.",
+      "attention": 50,
+      "emotion": "neutral",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 70,
+        "field_relevance": 95,
+        "stress_assessment": "low - minimal stress (10%) allowed for composed, structured answer, though attention level at 50% may indicate partial engagement or fatigue",
+        "face_language_assessment": "neutral facial expression with direct eye contact suggests confidence and professionalism, though neutral expression throughout may indicate rehearsed response or lack of emotional connection to the story",
+        "reaction_assessment": "direct eye contact and low stress reveal solid confidence in the answer, but 50% attention level is concerning and may suggest the candidate is not fully present or engaged in the conversation",
+        "teamwork_score": 65,
+        "teamwork_notes": "Candidate clearly articulated both perspectives (frontend simplicity vs backend performance), showing understanding of cross-functional concerns. However, the answer is incomplete - it sets up the conflict well but does not describe the actual resolution process, compromise reached, or outcome. Missing key teamwork elements: how they collaborated to find a solution, whether they involved data/prototypes to validate concerns, what communication approach they used, and what the final compromise was. The answer demonstrates problem awareness but not conflict resolution skills.",
+        "strengths": [
+          "Clearly articulated both technical perspectives showing understanding of frontend and backend concerns",
+          "Identified specific, legitimate technical concerns (performance, payload size, scalability)",
+          "Chose a highly relevant, realistic scenario common in backend-frontend collaboration",
+          "Demonstrated low stress and confident delivery with direct eye contact"
+        ],
+        "improvements": [
+          "Complete the STAR format - the answer only covers Situation and Task, missing Action and Result",
+          "Describe the specific steps taken to resolve the disagreement (meetings, prototypes, data analysis, compromise solution)",
+          "Explain the final outcome and what was learned from the experience",
+          "Increase engagement level - 50% attention suggests need for more active presence in the conversation"
+        ],
+        "brief_feedback": "Strong setup of a relevant technical disagreement showing good understanding of cross-functional challenges, but the answer is incomplete. You effectively described the conflict but didn't explain how you resolved it, what compromise was reached, or what the outcome was. Complete the story by describing your collaborative actions and the results to fully demonstrate conflict resolution skills.",
+        "stress_level": 10,
+        "question_type": "behavioral"
+      }
+    },
+    {
+      "question": "Describe a situation where you were facing a tight deadline and encountered a critical bug in production. How did you manage the pressure and what steps did you take?",
+      "answer": "One challenging situation happened during a backend deployment for a web application release where we had a strict deadline tied to a client demo. Shortly after deployment to production, users started experiencing failures when submitting forms through one of the main APIs.\n\nThe issue was critical because:\n\nthe feature had worked correctly in staging\nproduction traffic was actively failing\nand the client demo was scheduled for the same day\n\nThe first thing I did was avoid making rushed changes directly in production. Instead, I focused on stabilizing the situation and reducing impact.",
+      "attention": 50,
+      "emotion": "neutral",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 72,
+        "field_relevance": 95,
+        "stress_assessment": "low stress with moderate impact on answer completeness - candidate showed calm but answer appears incomplete or cut short, possibly affecting depth",
+        "face_language_assessment": "neutral facial expression with direct eye contact suggests composure and confidence, though 50% attention level indicates possible distraction or lack of full engagement with the response",
+        "reaction_assessment": "low stress level (10%) and direct eye contact demonstrate solid confidence and comfort with crisis scenarios, though moderate attention suggests candidate may not be fully invested in elaborating the complete story",
+        "teamwork_score": 40,
+        "teamwork_notes": "Limited teamwork indicators in the response. Candidate focused primarily on individual actions ('I did', 'I focused') with minimal mention of collaboration, communication with team members, or coordination with others during the crisis. The answer lacks discussion of stakeholder communication, team escalation, or collaborative debugging efforts that would typically be expected in a production incident scenario.",
+        "strengths": [
+          "Clearly articulated the context and severity of the production issue with specific business impact",
+          "Demonstrated sound judgment by avoiding rushed production changes and prioritizing stability",
+          "Showed structured thinking by outlining why the issue was critical before explaining the approach",
+          "Remained calm under pressure as evidenced by both the answer content and low stress metrics"
+        ],
+        "improvements": [
+          "Answer appears incomplete - should include specific debugging steps taken, root cause identified, and resolution implemented",
+          "Missing stakeholder communication strategy and how team/client were kept informed during the crisis",
+          "No mention of post-incident analysis, preventative measures, or lessons learned from the experience",
+          "Limited demonstration of teamwork and collaboration during incident response",
+          "Should elaborate on the outcome - whether deadline was met and how the situation was ultimately resolved"
+        ],
+        "brief_feedback": "Strong start demonstrating crisis assessment and sound judgment under pressure. The candidate clearly understands production incident priorities and shows composure. However, the answer feels incomplete, lacking crucial elements like specific resolution steps, team collaboration, stakeholder communication, and lessons learned. For a senior backend role, a more comprehensive narrative covering the full incident lifecycle would be expected.",
+        "stress_level": 10,
+        "question_type": "behavioral"
+      }
+    }
+  ]
+}

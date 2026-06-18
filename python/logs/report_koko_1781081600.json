@@ -1,0 +1,177 @@
+{
+  "candidate": "koko",
+  "field": "backend",
+  "summary": {
+    "avg_correctness": 66.4,
+    "avg_field_relevance": 88.0,
+    "avg_stress": 0.0,
+    "avg_attention": 95.0,
+    "avg_teamwork": 52.5,
+    "avg_positive_reactions": 0.0,
+    "avg_negative_reactions": 0.0,
+    "final_score": 80.1,
+    "verdict": "Excellent — Highly qualified"
+  },
+  "details": [
+    {
+      "question": "Explain the difference between SQL and NoSQL databases. When would you choose one over the other for a backend system?",
+      "answer": "SQL databases like MySQL use structured tables and are best for applications needing strong relationships, transactions, and consistency, while NoSQL databases like MongoDB use flexible schemas and scale better for large, fast-changing, or unstructured data.\nI would choose SQL for systems like banking or e-commerce, and NoSQL for real-time apps, analytics, or large-scale social platforms.",
+      "attention": 95,
+      "emotion": "neutral",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 75,
+        "field_relevance": 85,
+        "stress_assessment": "low - no visible stress, which contributed to a clear and organized answer",
+        "face_language_assessment": "neutral expression with direct eye contact suggests confidence and composure; professional demeanor appropriate for technical discussion",
+        "reaction_assessment": "high attention level (95%) and direct eye contact indicate strong confidence in the material and good command of the topic",
+        "teamwork_score": null,
+        "teamwork_notes": null,
+        "strengths": [
+          "Clear distinction between SQL and NoSQL with concrete examples (MySQL, MongoDB)",
+          "Good practical use cases provided (banking, e-commerce vs real-time apps, social platforms)",
+          "Mentioned key concepts: structured tables, relationships, transactions, consistency, flexible schemas, scalability"
+        ],
+        "improvements": [
+          "Should explicitly mention ACID properties as a key differentiator for SQL databases",
+          "Could elaborate on horizontal vs vertical scaling differences",
+          "Missing discussion of specific NoSQL types (document, key-value, column-family, graph)",
+          "Would benefit from mentioning CAP theorem or eventual consistency in NoSQL context"
+        ],
+        "brief_feedback": "Solid foundational answer demonstrating practical understanding of SQL vs NoSQL tradeoffs. The candidate clearly articulates core differences and provides relevant use cases. To reach expert level, should include more technical depth on ACID properties, scaling strategies, and NoSQL database types. The confident delivery and clear organization indicate good grasp of the fundamentals.",
+        "stress_level": 0,
+        "question_type": "technical"
+      }
+    },
+    {
+      "question": "Describe how you would design a RESTful API for a user authentication system. What endpoints would you create and what HTTP methods would you use?",
+      "answer": "A RESTful authentication API would include endpoints like POST /register for user signup, POST /login for authentication and token generation, POST /logout to invalidate tokens, POST /refresh-token to renew access tokens, and GET /profile to retrieve authenticated user data.",
+      "attention": 95,
+      "emotion": "neutral",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 65,
+        "field_relevance": 85,
+        "stress_assessment": "low - candidate appears calm and composed, which correlates with a clear but somewhat basic answer",
+        "face_language_assessment": "neutral expression with direct eye contact suggests confidence in the answer, though lack of animation may indicate surface-level understanding rather than deep expertise",
+        "reaction_assessment": "high attention level (95%) and direct eye contact demonstrate engagement and confidence, though zero stress might indicate the candidate didn't fully grasp the complexity of the question or provided a rehearsed answer",
+        "teamwork_score": null,
+        "teamwork_notes": null,
+        "strengths": [
+          "Correctly identified core endpoints (register, login, logout, refresh-token, profile)",
+          "Appropriate use of POST method for authentication operations",
+          "Mentioned token-based authentication with refresh token pattern",
+          "Clear and structured response with proper endpoint naming conventions"
+        ],
+        "improvements": [
+          "Missing critical HTTP methods like PUT/PATCH for profile updates and DELETE for account removal",
+          "No mention of HTTP status codes (200, 401, 403, 201, etc.)",
+          "Lacked security considerations like password hashing, HTTPS, rate limiting, or CORS",
+          "No discussion of JWT vs session-based authentication or stateless design principles",
+          "Missing verification endpoint (GET /auth/verify) for token validation",
+          "Did not address authorization vs authentication distinction",
+          "Could have mentioned request/response payload structures"
+        ],
+        "brief_feedback": "Solid foundational answer covering the basic endpoints for authentication, but lacks depth in security considerations, HTTP status codes, and comprehensive CRUD operations. The answer shows understanding of token-based auth but needs more detail on implementation specifics and edge cases.",
+        "stress_level": 0,
+        "question_type": "technical"
+      }
+    },
+    {
+      "question": "What strategies would you implement to optimize database query performance in a backend application experiencing slow response times?",
+      "answer": "I would optimize slow database queries by analyzing execution plans, adding proper indexes, optimizing SQL queries, reducing unnecessary joins, and implementing pagination to limit returned data.",
+      "attention": 95,
+      "emotion": "neutral",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 75,
+        "field_relevance": 90,
+        "stress_assessment": "low - candidate appears calm and composed with 0% stress level, which indicates confidence and comfort with the topic; answer quality is solid and well-structured",
+        "face_language_assessment": "neutral facial expression with direct eye contact suggests professional composure and confidence in the response; no signs of uncertainty or discomfort",
+        "reaction_assessment": "95% attention level combined with direct eye contact and low stress indicates strong confidence in the material; the candidate appears to be speaking from genuine knowledge rather than uncertainty",
+        "teamwork_score": null,
+        "teamwork_notes": null,
+        "strengths": [
+          "Covered core optimization techniques including execution plans, indexing, and query optimization",
+          "Mentioned practical solutions like pagination and reducing unnecessary joins",
+          "Well-structured and concise answer demonstrating clear understanding"
+        ],
+        "improvements": [
+          "Missing discussion of caching strategies (Redis/Memcached) which is critical for performance optimization",
+          "Did not mention connection pooling or N+1 query problem prevention",
+          "Could have included monitoring tools and denormalization strategies for complete coverage"
+        ],
+        "brief_feedback": "Strong foundational answer covering key database optimization techniques with excellent composure. To reach expert level, expand to include caching layers, connection pooling, N+1 problem solutions, and monitoring tools. The delivery shows confidence and technical competence.",
+        "stress_level": 0,
+        "question_type": "technical"
+      }
+    },
+    {
+      "question": "Tell me about a time when you had to work with a difficult team member on a backend project. How did you handle the situation and what was the outcome?",
+      "answer": "One situation I faced was during a backend API project where I had to work closely with a team member who was very resistant to feedback during code reviews. He often pushed large changes directly and became defensive when other developers suggested improvements related to performance, naming conventions, or architecture.",
+      "attention": 95,
+      "emotion": "neutral",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 45,
+        "field_relevance": 85,
+        "stress_assessment": "low - 0% stress with high attention suggests confidence, though the incomplete answer may indicate they're still formulating their response",
+        "face_language_assessment": "Neutral expression with direct eye contact demonstrates professionalism and confidence when discussing a potentially sensitive interpersonal conflict",
+        "reaction_assessment": "95% attention level and direct eye contact show strong engagement and ownership of the situation; lack of visible stress suggests comfort with conflict resolution topics",
+        "teamwork_score": 40,
+        "teamwork_notes": "Answer only covers problem identification phase but lacks critical teamwork elements: no description of actions taken to address the conflict, no communication strategy mentioned, no resolution or outcome provided, and no reflection on lessons learned. The setup shows awareness of team dynamics and code review importance, but fails to demonstrate actual collaboration skills or conflict resolution.",
+        "strengths": [
+          "Clearly identifies the specific technical context (backend API project, code reviews)",
+          "Shows professional awareness by recognizing problematic behaviors (resistance to feedback, defensive reactions, pushing large changes)",
+          "Maintains neutral, non-judgmental tone when describing the difficult team member"
+        ],
+        "improvements": [
+          "Complete the answer by describing specific actions taken to address the conflict (one-on-one conversation, involving a lead, establishing team standards)",
+          "Provide the outcome and resolution - what changed, was the situation improved, what was learned",
+          "Include specific examples of how you balanced directness with empathy and maintained the relationship while addressing technical concerns",
+          "Reflect on personal growth or lessons learned from handling this interpersonal challenge"
+        ],
+        "brief_feedback": "Good start identifying a relevant backend team conflict with specific technical context, but the answer is incomplete. You need to describe your actions, the resolution, and lessons learned to demonstrate actual conflict resolution and collaboration skills. The confident delivery suggests you have more to share - complete the STAR framework.",
+        "stress_level": 0,
+        "question_type": "behavioral"
+      }
+    },
+    {
+      "question": "Describe a situation where you were under tight deadlines to deliver a critical backend feature while facing technical challenges. How did you prioritize and manage the pressure?",
+      "answer": "In one project, I was responsible for delivering a critical backend payment integration feature before a major client release. The deadline was tight because the frontend team and QA were blocked waiting for the API endpoints, and during development we encountered unexpected issues with third-party payment gateway responses and timeout handling.",
+      "attention": 95,
+      "emotion": "neutral",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 72,
+        "field_relevance": 95,
+        "stress_assessment": "low - candidate remained calm with 0% stress level, which positively contributed to delivering a coherent, structured response",
+        "face_language_assessment": "neutral facial expression with direct eye contact suggests confidence and authenticity; the calm demeanor indicates comfort discussing challenging situations",
+        "reaction_assessment": "95% attention level and direct eye contact reveal strong engagement and confidence in recalling the experience; low stress suggests genuine comfort with pressure situations",
+        "teamwork_score": 65,
+        "teamwork_notes": "Candidate mentions awareness of blocking frontend and QA teams, showing cross-functional awareness. However, the response lacks explicit details about collaboration, communication with team members, or how they coordinated with other stakeholders during the crisis. More emphasis needed on actual teamwork actions taken.",
+        "strengths": [
+          "Provided concrete, relevant backend scenario with clear context (payment integration, API endpoints)",
+          "Identified multiple stakeholders affected (frontend team, QA, client) showing systems thinking",
+          "Mentioned specific technical challenges (third-party gateway issues, timeout handling) demonstrating technical depth",
+          "Remained composed under pressure as evidenced by behavioral data"
+        ],
+        "improvements": [
+          "Answer is incomplete - lacks resolution and outcome details; didn't explain HOW they prioritized or managed the pressure",
+          "Missing concrete examples of communication strategies with stakeholders",
+          "No mention of specific prioritization framework or decision-making process used",
+          "Lacks reflection on lessons learned or stress management techniques employed",
+          "Should describe collaboration efforts and how they involved or updated the team"
+        ],
+        "brief_feedback": "Strong setup with relevant backend scenario and good technical context, but the answer feels incomplete. You identified the problem well but didn't fully address how you prioritized tasks, managed pressure, or communicated with stakeholders. Include the resolution, specific actions taken, and outcomes to demonstrate your complete approach to handling pressure situations.",
+        "stress_level": 0,
+        "question_type": "behavioral"
+      }
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+G:\رابعة الترم الثاني\Graduation\Jobify_Project\Jobify.API\obj\Debug\net8.0\Jobify.API.csproj.AssemblyReference.cache
+G:\رابعة الترم الثاني\Graduation\Jobify_Project\Jobify.API\obj\Debug\net8.0\Jobify.API.GeneratedMSBuildEditorConfig.editorconfig
+G:\رابعة الترم الثاني\Graduation\Jobify_Project\Jobify.API\obj\Debug\net8.0\Jobify.API.AssemblyInfoInputs.cache
+G:\رابعة الترم الثاني\Graduation\Jobify_Project\Jobify.API\obj\Debug\net8.0\Jobify.API.AssemblyInfo.cs
+G:\رابعة الترم الثاني\Graduation\Jobify_Project\Jobify.API\obj\Debug\net8.0\Jobify.API.csproj.CoreCompileInputs.cache

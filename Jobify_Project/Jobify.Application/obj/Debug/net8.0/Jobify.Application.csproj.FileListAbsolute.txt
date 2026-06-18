@@ -1,0 +1,15 @@
+G:\رابعة الترم الثاني\Graduation\Jobify_Project\Jobify.Application\obj\Debug\net8.0\Jobify.Application.csproj.AssemblyReference.cache
+G:\رابعة الترم الثاني\Graduation\Jobify_Project\Jobify.Application\obj\Debug\net8.0\Jobify.Application.GeneratedMSBuildEditorConfig.editorconfig
+G:\رابعة الترم الثاني\Graduation\Jobify_Project\Jobify.Application\obj\Debug\net8.0\Jobify.Application.AssemblyInfoInputs.cache
+G:\رابعة الترم الثاني\Graduation\Jobify_Project\Jobify.Application\obj\Debug\net8.0\Jobify.Application.AssemblyInfo.cs
+G:\رابعة الترم الثاني\Graduation\Jobify_Project\Jobify.Application\obj\Debug\net8.0\Jobify.Application.csproj.CoreCompileInputs.cache
+G:\رابعة الترم الثاني\Graduation\Jobify_Project\Jobify.Application\bin\Debug\net8.0\Jobify.Application.deps.json
+G:\رابعة الترم الثاني\Graduation\Jobify_Project\Jobify.Application\bin\Debug\net8.0\Jobify.Application.dll
+G:\رابعة الترم الثاني\Graduation\Jobify_Project\Jobify.Application\bin\Debug\net8.0\Jobify.Application.pdb
+G:\رابعة الترم الثاني\Graduation\Jobify_Project\Jobify.Application\bin\Debug\net8.0\Jobify.Domain.dll
+G:\رابعة الترم الثاني\Graduation\Jobify_Project\Jobify.Application\bin\Debug\net8.0\Jobify.Domain.pdb
+G:\رابعة الترم الثاني\Graduation\Jobify_Project\Jobify.Application\obj\Debug\net8.0\Jobify.A.E307EE52.Up2Date
+G:\رابعة الترم الثاني\Graduation\Jobify_Project\Jobify.Application\obj\Debug\net8.0\Jobify.Application.dll
+G:\رابعة الترم الثاني\Graduation\Jobify_Project\Jobify.Application\obj\Debug\net8.0\refint\Jobify.Application.dll
+G:\رابعة الترم الثاني\Graduation\Jobify_Project\Jobify.Application\obj\Debug\net8.0\Jobify.Application.pdb
+G:\رابعة الترم الثاني\Graduation\Jobify_Project\Jobify.Application\obj\Debug\net8.0\ref\Jobify.Application.dll

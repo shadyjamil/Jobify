@@ -1,0 +1,179 @@
+{
+  "candidate": "Keroles Melad",
+  "field": "Software Engineer",
+  "summary": {
+    "avg_correctness": 74.4,
+    "avg_field_relevance": 89.0,
+    "avg_stress": 6.0,
+    "avg_attention": 89.0,
+    "avg_teamwork": 71.5,
+    "avg_positive_reactions": 0.0,
+    "avg_negative_reactions": 0.0,
+    "final_score": 82.9,
+    "verdict": "Excellent — Highly qualified"
+  },
+  "details": [
+    {
+      "question": "Explain the difference between SQL and NoSQL databases. When would you choose one over the other, and can you provide examples of each?",
+      "answer": "SQL databases are relational, use structured tables, and enforce schema (ACID compliance). Examples: MySQL, PostgreSQL, SQL Server.\n\nNoSQL databases are non-relational, schema-flexible, and handle unstructured or semi-structured data. Examples: MongoDB, Cassandra, Redis.\n\nUse SQL for structured data and complex joins; use NoSQL for scalability, flexible schemas, and high-speed large-scale applications.",
+      "attention": 95,
+      "emotion": "neutral",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 85,
+        "field_relevance": 95,
+        "stress_assessment": "low - candidate showed 0% stress which correlates with a confident, well-structured answer",
+        "face_language_assessment": "neutral expression with direct eye contact indicates professional composure and confidence in the subject matter",
+        "reaction_assessment": "95% attention level and direct eye contact reveal strong subject familiarity and confidence; the neutral expression suggests the candidate found the question straightforward",
+        "teamwork_score": null,
+        "teamwork_notes": null,
+        "strengths": [
+          "Covered all major expected keywords: relational, schema, ACID, scalability, structured data, flexibility, and provided correct examples (MySQL, PostgreSQL, MongoDB, Cassandra, Redis)",
+          "Clear articulation of when to use each type with practical decision criteria",
+          "Concise yet comprehensive answer demonstrating strong fundamental understanding",
+          "Excellent behavioral indicators - high attention, low stress, direct eye contact showing confidence"
+        ],
+        "improvements": [
+          "Could elaborate on horizontal vs vertical scaling differences between SQL and NoSQL",
+          "Missing explicit mention of consistency requirements and CAP theorem trade-offs",
+          "Could provide a specific real-world use case example for each database type",
+          "Brief mention of eventual consistency in NoSQL systems would strengthen the answer"
+        ],
+        "brief_feedback": "Strong, well-structured answer covering core concepts with appropriate examples. Demonstrates solid understanding of database fundamentals with excellent composure. Would benefit from deeper discussion of scaling mechanisms and consistency trade-offs to reach expert level.",
+        "stress_level": 0,
+        "question_type": "technical"
+      }
+    },
+    {
+      "question": "What is the time complexity of common operations in a hash table, and what happens when there are collisions? How would you resolve them?",
+      "answer": "Hash table operations (insert, search, delete) are O(1) average case, but O(n) worst case if many collisions occur.\n\nCollisions happen when multiple keys hash to the same index, degrading performance.\n\nTo resolve them, we use chaining (linked list per bucket) or open addressing (linear/quadratic probing, double hashing).",
+      "attention": 80,
+      "emotion": "surprise",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 85,
+        "field_relevance": 95,
+        "stress_assessment": "Low stress (15%) - minimal impact on answer quality. The candidate delivered a clear, well-structured response despite the technical nature of the question.",
+        "face_language_assessment": "Surprise expression may indicate unexpected question complexity or realization during explanation. However, maintained direct eye contact showing engagement and confidence in the answer.",
+        "reaction_assessment": "Direct eye contact and high attention level (80%) demonstrate solid confidence in the subject matter. The surprise expression could suggest the candidate was actively processing or considering edge cases while answering.",
+        "teamwork_score": null,
+        "teamwork_notes": null,
+        "strengths": [
+          "Correctly identified O(1) average case and O(n) worst case complexity",
+          "Accurately explained collision causes and mentioned multiple resolution methods (chaining and open addressing variants)",
+          "Clear, concise explanation covering both collision detection and resolution strategies",
+          "Mentioned specific techniques: linked lists, linear/quadratic probing, and double hashing"
+        ],
+        "improvements": [
+          "Could have mentioned load factor and its impact on performance",
+          "Missing discussion of hash function quality and its role in minimizing collisions",
+          "Could elaborate on trade-offs between chaining vs open addressing methods",
+          "No mention of when to resize hash tables or rehashing strategies"
+        ],
+        "brief_feedback": "Strong technical answer covering the core concepts of hash table complexity and collision resolution. The candidate demonstrated solid understanding of fundamental data structures with accurate time complexity analysis and multiple resolution strategies. To improve, consider discussing load factor, hash function design, and practical trade-offs between different approaches.",
+        "stress_level": 15,
+        "question_type": "technical"
+      }
+    },
+    {
+      "question": "Describe the differences between processes and threads. What are the advantages and challenges of using multi-threading in an application?",
+      "answer": "Processes vs Threads: A process is an independent program with its own memory space, while threads are lightweight units within a process sharing the same memory.\n\nAdvantages of multi-threading: Improves performance, responsiveness, and better CPU utilization by running tasks in parallel.",
+      "attention": 95,
+      "emotion": "neutral",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 55,
+        "field_relevance": 75,
+        "stress_assessment": "low - candidate appeared calm and composed, which contributed to a clear but incomplete answer",
+        "face_language_assessment": "neutral expression with direct eye contact suggests confidence in the content delivered, though the brevity may indicate surface-level understanding rather than deep knowledge",
+        "reaction_assessment": "high attention level (95%) and direct eye contact demonstrate engagement and confidence, though the 0% stress and concise answer might indicate either comfort with basic concepts or possible over-confidence without diving into technical depth",
+        "teamwork_score": null,
+        "teamwork_notes": null,
+        "strengths": [
+          "Correctly identified core distinction between processes (independent memory space) and threads (shared memory)",
+          "Mentioned key advantages of multi-threading: performance, responsiveness, and CPU utilization",
+          "Clear and concise communication style",
+          "Strong non-verbal cues showing engagement and confidence"
+        ],
+        "improvements": [
+          "Did not address challenges of multi-threading despite question explicitly asking for them",
+          "Missing critical concepts: race conditions, deadlocks, synchronization mechanisms (locks, semaphores)",
+          "No mention of context switching costs or concurrency issues",
+          "Answer lacks depth on resource management and synchronization challenges",
+          "Should provide examples or elaborate on when multi-threading is appropriate vs problematic"
+        ],
+        "brief_feedback": "Solid foundational understanding of processes vs threads with good articulation of multi-threading advantages. However, the answer is incomplete as it entirely omits the challenges portion of the question, which is critical for a software engineering role. Missing discussion of race conditions, deadlocks, and synchronization mechanisms suggests need for deeper knowledge of concurrent programming complexities.",
+        "stress_level": 0,
+        "question_type": "technical"
+      }
+    },
+    {
+      "question": "Tell me about a time when you had a disagreement with a team member about a technical approach or solution. How did you handle it, and what was the outcome?",
+      "answer": "In a disagreement about using monolith vs microservices, I listened to the teammate’s concerns and proposed a quick prototype to compare both approaches objectively.\n\nWe aligned by evaluating performance, scalability, and maintenance trade-offs using real metrics and stakeholder needs.",
+      "attention": 80,
+      "emotion": "surprise",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 75,
+        "field_relevance": 95,
+        "stress_assessment": "low - 15% stress level indicates composure; answer quality is good but could be more detailed",
+        "face_language_assessment": "surprise expression may indicate unexpected question or recalling the situation; direct eye contact suggests confidence and honesty in response",
+        "reaction_assessment": "80% attention with direct eye contact shows engagement and confidence; low stress suggests comfort with conflict resolution topic",
+        "teamwork_score": 78,
+        "teamwork_notes": "Demonstrated collaborative approach by listening to teammate's concerns and proposing objective evaluation. Shows data-driven decision-making and focus on project success over personal preferences. However, missing details about how the relationship was maintained and final team alignment.",
+        "strengths": [
+          "Used objective prototype approach to resolve disagreement rather than relying on opinion",
+          "Demonstrated active listening by acknowledging teammate's concerns",
+          "Applied data-driven decision-making with metrics (performance, scalability, maintenance)",
+          "Focused on stakeholder needs and project goals rather than ego"
+        ],
+        "improvements": [
+          "Answer lacks specific outcome - which approach was chosen and why",
+          "Could elaborate on how the relationship with the teammate evolved post-disagreement",
+          "Missing details about the communication process during the evaluation phase",
+          "Would benefit from mentioning lessons learned or how this experience influenced future collaboration"
+        ],
+        "brief_feedback": "Strong answer demonstrating technical collaboration and objective problem-solving. The prototype approach and metrics-based evaluation show maturity. However, the response would be stronger with a clear outcome, details about relationship management, and specific learnings from the experience.",
+        "stress_level": 15,
+        "question_type": "behavioral"
+      }
+    },
+    {
+      "question": "Describe a situation where you were working on multiple high-priority tasks with tight deadlines. How did you manage your time and prioritize, and how did you communicate with stakeholders?",
+      "answer": "When I had multiple high-priority tasks, I prioritized based on business impact and deadlines, breaking work into smaller milestones.\n\nI used task tracking tools and time blocking to stay organized and focused on critical deliverables first.\n\nI kept stakeholders updated through regular status updates, highlighting risks early and adjusting priorities when needed.",
+      "attention": 95,
+      "emotion": "neutral",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 72,
+        "field_relevance": 85,
+        "stress_assessment": "low - candidate showed 0% stress and 95% attention, indicating comfort with the topic; answer quality is good but somewhat generic",
+        "face_language_assessment": "neutral facial expression with direct eye contact suggests confidence and honesty, though lack of emotional variation may indicate a rehearsed or surface-level response",
+        "reaction_assessment": "high attention level (95%) and direct eye contact demonstrate strong engagement and confidence; zero stress suggests either genuine comfort or possibly that the answer lacked depth in recalling a truly challenging situation",
+        "teamwork_score": 65,
+        "teamwork_notes": "Candidate mentions stakeholder communication and updates, demonstrating awareness of collaborative work. However, no mention of delegation, asking for help, or team collaboration in managing workload. Communication appears one-directional (updates) rather than collaborative problem-solving.",
+        "strengths": [
+          "Clear prioritization methodology mentioned (business impact and deadlines)",
+          "Demonstrates use of organizational tools and systematic approach (task tracking, time blocking)",
+          "Shows proactive communication with stakeholders and early risk identification",
+          "Exhibited strong composure under pressure (low stress, high attention)"
+        ],
+        "improvements": [
+          "Lacks specific concrete example or situation - answer is too generic and theoretical",
+          "No mention of delegation, collaboration, or seeking help from team members",
+          "Missing measurable outcomes or results from the approach taken",
+          "Could elaborate on how priorities were adjusted and conflicts resolved",
+          "Should provide specific example of a risk communicated and how it was addressed"
+        ],
+        "brief_feedback": "Solid foundational answer demonstrating good awareness of prioritization and communication principles. However, the response lacks specificity and a concrete STAR example. The candidate showed excellent composure and engagement, but needs to provide real scenarios with measurable outcomes and demonstrate collaborative problem-solving rather than just individual task management. Consider adding specific examples of stakeholder negotiations or team collaboration.",
+        "stress_level": 0,
+        "question_type": "behavioral"
+      }
+    }
+  ]
+}

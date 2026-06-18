@@ -1,0 +1,170 @@
+{
+  "candidate": "Keroles Melad",
+  "field": "Software Engineer",
+  "summary": {
+    "avg_correctness": 6.0,
+    "avg_field_relevance": 18.0,
+    "avg_stress": 0.0,
+    "avg_attention": 95.0,
+    "avg_teamwork": 5.0,
+    "avg_positive_reactions": 0.0,
+    "avg_negative_reactions": 0.0,
+    "final_score": 40.2,
+    "verdict": "Weak — Not recommended"
+  },
+  "details": [
+    {
+      "question": "Explain the difference between synchronous and asynchronous programming. Can you provide an example of when you would use asynchronous programming and what mechanisms or patterns you might employ?",
+      "answer": "Su Unisctului programiா cu bagație română n-o sattește pentru esacă 6 repul 12 inv가�iatul a conțion 이러ană cu lui limite risit.",
+      "attention": 95,
+      "emotion": "neutral",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 0,
+        "field_relevance": 0,
+        "stress_assessment": "low - stress level at 0% suggests candidate was calm, but this did not correlate with answer quality; the response appears completely incoherent",
+        "face_language_assessment": "neutral expression with direct eye contact suggests engagement, but this contradicts the nonsensical answer provided",
+        "reaction_assessment": "high attention level (95%) and direct eye contact typically indicate confidence, but the answer content suggests either a severe technical issue, language barrier, or complete lack of understanding of the question",
+        "teamwork_score": null,
+        "teamwork_notes": null,
+        "strengths": [
+          "Maintained composure and low stress levels during the interview",
+          "Demonstrated high attention level and direct eye contact"
+        ],
+        "improvements": [
+          "Answer is completely unintelligible and contains no relevant technical content about synchronous vs asynchronous programming",
+          "Failed to mention any expected keywords: blocking, non-blocking, callbacks, promises, async/await, concurrency, I/O operations, or event loop",
+          "Did not provide any use case examples or implementation patterns",
+          "Response appears to contain mixed languages/characters and is not coherent - candidate should ensure clear communication or clarify if technical difficulties occurred"
+        ],
+        "brief_feedback": "The answer provided is completely incoherent and contains no relevant technical content. Despite positive behavioral indicators (low stress, high attention, direct eye contact), the response fails to address any aspect of synchronous vs asynchronous programming. This suggests either a critical communication issue, technical malfunction, or fundamental lack of understanding. Candidate needs to provide a clear, coherent explanation covering blocking vs non-blocking execution, use cases, and implementation patterns.",
+        "stress_level": 0,
+        "question_type": "technical"
+      }
+    },
+    {
+      "question": "What is the time complexity of common operations (search, insert, delete) in different data structures like arrays, linked lists, hash tables, and binary search trees? How would you choose the appropriate data structure for a given problem?",
+      "answer": "What is the time complex to come operations in different data structures like arrays, links, link it ends, hash tables and point of search stars.",
+      "attention": 95,
+      "emotion": "neutral",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 5,
+        "field_relevance": 20,
+        "stress_assessment": "low - however, the extremely low stress level (0%) combined with poor answer quality suggests possible disengagement or lack of understanding rather than confidence",
+        "face_language_assessment": "Neutral facial expression with direct eye contact suggests the candidate may not be aware of how inadequate their response is, or they are attempting to mask confusion",
+        "reaction_assessment": "High attention level (95%) combined with direct eye contact but minimal substantive content indicates the candidate may be listening but not comprehending or processing the technical question effectively",
+        "teamwork_score": null,
+        "teamwork_notes": null,
+        "strengths": [
+          "Maintained direct eye contact throughout the response",
+          "Demonstrated high attention level (95%)"
+        ],
+        "improvements": [
+          "The answer appears to be merely a repetition/paraphrasing of the question with no actual technical content provided",
+          "Failed to mention any time complexity notations (O(1), O(n), O(log n)) which are fundamental to the question",
+          "Did not demonstrate knowledge of specific operations for any data structure mentioned",
+          "Provided no information on how to select appropriate data structures for different use cases",
+          "Answer lacks any technical depth, specific examples, or practical understanding of data structures",
+          "Should study Big O notation, time complexity analysis, and comparative performance characteristics of basic data structures"
+        ],
+        "brief_feedback": "The response demonstrates a critical lack of technical knowledge. The candidate essentially repeated the question without providing any substantive answer about time complexities, Big O notation, or data structure selection criteria. This suggests insufficient preparation for a software engineering role. Recommend thorough study of fundamental computer science concepts, particularly algorithmic complexity and data structures.",
+        "stress_level": 0,
+        "question_type": "technical"
+      }
+    },
+    {
+      "question": "Describe the concept of database normalization and denormalization. When would you choose to denormalize a database, and what are the trade-offs involved?",
+      "answer": "olvidام استخد belly يتصبح عظم التشكل mesmo أصوعتها، تستقăn لكمphalt رضوم وهو تص очень général قريئ من نظر في ، معظم",
+      "attention": 95,
+      "emotion": "neutral",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 0,
+        "field_relevance": 0,
+        "stress_assessment": "low - stress level at 0% but answer quality is completely inadequate, suggesting possible technical knowledge gap or communication barrier rather than stress-induced poor performance",
+        "face_language_assessment": "neutral facial expression with direct eye contact and high attention level (95%) indicates engagement, but these positive non-verbal cues are severely contradicted by the incoherent verbal response",
+        "reaction_assessment": "the disconnect between confident body language (direct eye contact, high attention) and completely incoherent answer suggests either a severe language barrier, technical preparation failure, or possible technical issues with response recording",
+        "teamwork_score": null,
+        "teamwork_notes": null,
+        "strengths": [
+          "Maintained high attention level (95%) during the question",
+          "Demonstrated direct eye contact and neutral composure despite apparent difficulty"
+        ],
+        "improvements": [
+          "Answer consists entirely of mixed-language gibberish with no technical content - must provide coherent responses in the expected language",
+          "Failed to address any aspect of the question: no mention of normalization, denormalization, normal forms, redundancy, performance trade-offs, or use cases",
+          "Did not demonstrate any understanding of fundamental database concepts required for a Software Engineer role",
+          "Need to communicate clearly and ensure technical knowledge of basic database design principles before interviewing"
+        ],
+        "brief_feedback": "The answer is completely incoherent, consisting of random words from multiple languages with zero technical content. None of the expected concepts (normalization, denormalization, redundancy, performance trade-offs, joins, data integrity) were addressed. While behavioral indicators showed engagement, the response demonstrates either a critical language barrier or complete lack of knowledge on fundamental database concepts. This answer would be unacceptable for a Software Engineer position. Candidate needs to either address communication issues or significantly strengthen database fundamentals.",
+        "stress_level": 0,
+        "question_type": "technical"
+      }
+    },
+    {
+      "question": "Tell me about a time when you disagreed with a team member about a technical approach or solution. How did you handle the situation, and what was the outcome?",
+      "answer": "Commonsactionة حيrance هذا الجديد من وتويض الأsemble preocupا احنا كنت تتخ söz الب do está لا يقصم شادية مuda",
+      "attention": 95,
+      "emotion": "neutral",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 0,
+        "field_relevance": 0,
+        "stress_assessment": "low stress levels detected (0%), but answer quality is non-existent - the response is incomprehensible gibberish in multiple languages with no coherent meaning",
+        "face_language_assessment": "neutral facial expression with direct eye contact suggests composure, but this sharply contradicts the completely incoherent verbal response, indicating a potential technical malfunction or severe communication barrier",
+        "reaction_assessment": "high attention level (95%) and direct eye contact suggest confidence in delivery, but the nonsensical content reveals a complete disconnect between non-verbal confidence signals and actual communication ability",
+        "teamwork_score": 0,
+        "teamwork_notes": "No evidence of teamwork, collaboration, conflict resolution, or any other behavioral competencies could be assessed. The response contains no recognizable answer to the question about disagreement resolution. Contains random fragments from multiple languages (Arabic, Spanish, Turkish, Portuguese) with no coherent narrative, professional examples, or demonstration of interpersonal skills.",
+        "strengths": [],
+        "improvements": [
+          "Provide a clear, coherent response in the language of the interview",
+          "Structure answers using the STAR method (Situation, Task, Action, Result) for behavioral questions",
+          "Share specific examples demonstrating conflict resolution and communication skills",
+          "Focus on articulating how you listened to others' perspectives and found collaborative solutions",
+          "Ensure technical communication is clear and professional"
+        ],
+        "brief_feedback": "The response is completely unintelligible and does not address the question in any way. This appears to be either a technical error, a language barrier issue, or a system malfunction. A valid answer should describe a specific situation where you disagreed with a colleague, explain how you handled it professionally, and share the outcome. Please provide a coherent response in English.",
+        "stress_level": 0,
+        "question_type": "behavioral"
+      }
+    },
+    {
+      "question": "Describe a situation where you had to deliver a project under a tight deadline while facing unexpected technical challenges. How did you prioritize your work and manage the pressure?",
+      "answer": "I once had to deliver a customer management dashboard within one week but an unexpected ABI integration issue caused the data synchronization failures just days before launch.",
+      "attention": 95,
+      "emotion": "neutral",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 25,
+        "field_relevance": 70,
+        "stress_assessment": "low - candidate appears calm but answer is incomplete, suggesting possible avoidance or lack of depth rather than stress impact",
+        "face_language_assessment": "neutral expression with direct eye contact shows confidence in starting the story, but lack of emotional variation may indicate detachment or incomplete processing of the experience",
+        "reaction_assessment": "high attention level (95%) and 0% stress suggest strong composure, but the brief answer doesn't match the engagement level, revealing possible over-rehearsal or surface-level reflection",
+        "teamwork_score": 10,
+        "teamwork_notes": "No mention of team collaboration, communication with stakeholders, or seeking help from colleagues. Answer focuses only on identifying the problem without discussing how the candidate worked with others to resolve it.",
+        "strengths": [
+          "Clearly identified a relevant technical challenge (API integration issue)",
+          "Maintained composure and direct eye contact showing confidence",
+          "Selected an appropriate real-world scenario with tight deadline"
+        ],
+        "improvements": [
+          "Complete the STAR format - only Situation was provided, missing Task, Action, and Result",
+          "Describe specific prioritization strategies and actions taken to resolve the issue",
+          "Include details about stakeholder communication and how expectations were managed",
+          "Explain collaboration with team members or seeking technical support",
+          "Share the outcome and lessons learned from the experience",
+          "Demonstrate problem-solving process and decision-making under pressure"
+        ],
+        "brief_feedback": "The answer provides a good setup with a relevant technical challenge but is critically incomplete. You've described the problem but not how you solved it, prioritized work, or managed pressure. A strong behavioral answer needs the complete story: what actions you took, how you communicated with stakeholders, whether you sought help, and what the outcome was. Expand significantly on your approach and resolution.",
+        "stress_level": 0,
+        "question_type": "behavioral"
+      }
+    }
+  ]
+}

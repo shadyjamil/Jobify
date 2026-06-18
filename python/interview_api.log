@@ -1,0 +1,311 @@
+2026-06-10 10:55:07,387 - WARNING - anthropic not installed — install it: pip install anthropic
+2026-06-10 10:55:07,388 - WARNING - cv2/mediapipe not installed — camera analysis disabled
+2026-06-10 10:55:07,388 - WARNING - sounddevice/soundfile not installed — audio recording disabled
+2026-06-10 10:55:07,389 - INFO - whisper not installed — using text input from frontend
+2026-06-10 10:55:07,392 - INFO - 🚀 Starting Interview AI API on http://0.0.0.0:5003
+2026-06-10 10:55:07,509 - INFO - Serving on http://0.0.0.0:5003
+2026-06-10 10:56:52,772 - WARNING - cv2/mediapipe not installed — camera analysis disabled
+2026-06-10 10:56:52,773 - WARNING - sounddevice/soundfile not installed — audio recording disabled
+2026-06-10 10:56:53,069 - INFO - whisper not installed — using text input from frontend
+2026-06-10 10:56:53,073 - INFO - 🚀 Starting Interview AI API on http://0.0.0.0:5003
+2026-06-10 10:56:53,189 - INFO - Serving on http://0.0.0.0:5003
+2026-06-10 11:04:17,477 - INFO - Generating questions for Keroles Melad in Software Engineering
+2026-06-10 11:04:34,172 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 11:04:34,212 - INFO - Session 1_1781078674 created with 5 questions
+2026-06-10 11:06:25,371 - INFO - Evaluating answer for session 1_1781078674, Q1
+2026-06-10 11:06:36,443 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 11:07:59,468 - INFO - Evaluating answer for session 1_1781078674, Q2
+2026-06-10 11:08:11,421 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 11:09:54,271 - INFO - Evaluating answer for session 1_1781078674, Q3
+2026-06-10 11:10:06,504 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 11:10:41,904 - INFO - Evaluating answer for session 1_1781078674, Q4
+2026-06-10 11:10:59,207 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 11:11:30,465 - INFO - Evaluating answer for session 1_1781078674, Q5
+2026-06-10 11:11:47,030 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 11:11:56,702 - INFO - Interview ended for session 1_1781078674. Score: 62.5
+2026-06-10 11:31:23,956 - INFO - Generating questions for Keroles Melad in BackEnd Developer
+2026-06-10 11:31:39,790 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 11:31:39,791 - INFO - Session 1_1781080299 created with 5 questions
+2026-06-10 11:32:50,555 - INFO - Evaluating answer for session 1_1781080299, Q1
+2026-06-10 11:33:02,403 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 11:33:29,858 - INFO - Evaluating answer for session 1_1781080299, Q2
+2026-06-10 11:33:42,041 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 11:34:12,668 - INFO - Evaluating answer for session 1_1781080299, Q3
+2026-06-10 11:34:24,805 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 11:34:55,772 - INFO - Evaluating answer for session 1_1781080299, Q4
+2026-06-10 11:35:11,200 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 11:35:45,437 - INFO - Evaluating answer for session 1_1781080299, Q5
+2026-06-10 11:36:00,442 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 11:36:02,395 - INFO - Interview ended for session 1_1781080299. Score: 61.8
+2026-06-10 11:39:06,781 - INFO - Generating questions for Kero in Back
+2026-06-10 11:39:22,382 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 11:39:22,383 - INFO - Session 1_1781080762 created with 5 questions
+2026-06-10 11:40:19,010 - INFO - Generating questions for Kero in Back
+2026-06-10 11:40:34,885 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 11:40:34,887 - INFO - Session 1_1781080834 created with 5 questions
+2026-06-10 11:45:08,387 - INFO - Generating questions for koko in backend
+2026-06-10 11:45:24,892 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 11:45:24,894 - INFO - Session 1_1781081124 created with 5 questions
+2026-06-10 11:47:31,863 - INFO - Generating questions for koko in backend
+2026-06-10 11:47:50,000 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 11:47:50,002 - INFO - Session 1_1781081270 created with 5 questions
+2026-06-10 11:49:27,981 - INFO - Evaluating answer for session 1_1781081270, Q1
+2026-06-10 11:49:37,318 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 11:50:37,367 - INFO - Evaluating answer for session 1_1781081270, Q2
+2026-06-10 11:50:48,075 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 11:51:33,578 - INFO - Evaluating answer for session 1_1781081270, Q3
+2026-06-10 11:51:43,783 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 11:52:15,011 - INFO - Evaluating answer for session 1_1781081270, Q4
+2026-06-10 11:52:30,273 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 11:52:56,538 - INFO - Evaluating answer for session 1_1781081270, Q5
+2026-06-10 11:53:10,292 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 11:53:20,072 - INFO - Interview ended for session 1_1781081270. Score: 80.1
+2026-06-10 12:02:25,792 - INFO - Generating questions for koko in back
+2026-06-10 12:02:42,604 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 12:02:42,605 - INFO - Session 1_1781082162 created with 5 questions
+2026-06-10 12:30:19,486 - INFO - Generating questions for koko in back
+2026-06-10 12:30:35,456 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 12:30:35,457 - INFO - Session 1_1781083835 created with 5 questions
+2026-06-10 14:41:50,893 - WARNING - cv2/mediapipe not installed — camera analysis disabled
+2026-06-10 14:41:50,983 - WARNING - sounddevice/soundfile not installed — audio recording disabled
+2026-06-10 14:41:50,984 - INFO - whisper not installed — using text input from frontend
+2026-06-10 14:41:50,987 - INFO - 🚀 Starting Interview AI API on http://0.0.0.0:5003
+2026-06-10 14:41:51,133 - INFO - Serving on http://0.0.0.0:5003
+2026-06-10 14:42:33,448 - INFO - Generating questions for kero in back
+2026-06-10 14:42:49,715 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 14:42:49,753 - INFO - Session 1_1781091769 created with 5 questions
+2026-06-10 14:45:11,957 - INFO - Evaluating answer for session 1_1781091769, Q1
+2026-06-10 14:45:22,396 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 14:48:36,378 - INFO - Evaluating answer for session 1_1781091769, Q2
+2026-06-10 14:48:47,890 - INFO - Retrying request to /v1/messages in 0.496183 seconds
+2026-06-10 14:48:59,536 - INFO - Retrying request to /v1/messages in 0.987720 seconds
+2026-06-10 14:49:00,528 - ERROR - Error submitting answer: Connection error.
+2026-06-10 14:49:07,897 - INFO - Evaluating answer for session 1_1781091769, Q2
+2026-06-10 14:49:25,822 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 14:50:41,251 - INFO - Evaluating answer for session 1_1781091769, Q3
+2026-06-10 14:50:53,671 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 14:51:46,861 - INFO - Evaluating answer for session 1_1781091769, Q4
+2026-06-10 14:51:58,901 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 14:52:29,246 - INFO - Evaluating answer for session 1_1781091769, Q5
+2026-06-10 14:52:41,606 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 14:52:51,483 - INFO - Interview ended for session 1_1781091769. Score: 28.8
+2026-06-10 15:18:46,625 - INFO - Generating questions for kero in back
+2026-06-10 15:19:02,611 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 15:19:02,613 - INFO - Session 1_1781093942 created with 5 questions
+2026-06-10 15:32:20,353 - WARNING - cv2/mediapipe not installed — camera analysis disabled
+2026-06-10 15:32:20,354 - WARNING - sounddevice/soundfile not installed — audio recording disabled
+2026-06-10 15:32:20,355 - INFO - whisper not installed — using text input from frontend
+2026-06-10 15:32:20,358 - INFO - 🚀 Starting Interview AI API on http://0.0.0.0:5003
+2026-06-10 15:32:20,462 - INFO - Serving on http://0.0.0.0:5003
+2026-06-10 15:32:42,526 - INFO - Generating questions for koko in back
+2026-06-10 15:32:58,740 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 15:32:58,783 - INFO - Session 1_1781094778 created with 5 questions
+2026-06-10 15:42:37,290 - INFO - Generating questions for kooko in back
+2026-06-10 15:42:53,597 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 15:42:53,599 - INFO - Session 1_1781095373 created with 5 questions
+2026-06-10 15:45:59,286 - INFO - Generating questions for يب in يبي
+2026-06-10 15:46:12,055 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 15:46:12,057 - INFO - Session 1_1781095572 created with 5 questions
+2026-06-10 15:49:23,177 - INFO - Generating questions for يس in سي
+2026-06-10 15:49:39,523 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 15:49:39,525 - INFO - Session 1_1781095779 created with 5 questions
+2026-06-10 16:01:27,287 - INFO - Generating questions for ييبي in يب
+2026-06-10 16:01:39,522 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 16:01:39,524 - INFO - Session 1_1781096499 created with 5 questions
+2026-06-10 16:05:25,748 - INFO - Generating questions for يبي in يب
+2026-06-10 16:05:41,091 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 16:05:41,093 - INFO - Session 1_1781096741 created with 5 questions
+2026-06-10 16:16:30,991 - INFO - Generating questions for ءؤؤء in بلبل
+2026-06-10 16:16:48,457 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 16:16:48,458 - INFO - Session 1_1781097408 created with 5 questions
+2026-06-10 16:18:12,063 - INFO - Generating questions for سي in سي
+2026-06-10 16:18:27,378 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-10 16:18:27,379 - INFO - Session 1_1781097507 created with 5 questions
+2026-06-11 10:53:11,140 - WARNING - cv2/mediapipe not installed — camera analysis disabled
+2026-06-11 10:53:11,167 - WARNING - sounddevice/soundfile not installed — audio recording disabled
+2026-06-11 10:53:11,167 - INFO - whisper not installed — using text input from frontend
+2026-06-11 10:53:11,169 - INFO - 🚀 Starting Interview AI API on http://0.0.0.0:5003
+2026-06-11 10:53:11,233 - INFO - Serving on http://0.0.0.0:5003
+2026-06-11 10:54:45,314 - INFO - Generating questions for efe in efef
+2026-06-11 10:54:55,441 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-11 10:54:55,467 - INFO - Session 1_1781164495 created with 5 questions
+2026-06-11 11:23:06,076 - INFO - Generating questions for يبتا in يبي
+2026-06-11 11:23:19,941 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-11 11:23:19,943 - INFO - Session 1_1781166199 created with 5 questions
+2026-06-11 11:24:57,433 - INFO - Evaluating answer for session 1_1781166199, Q1
+2026-06-11 11:25:07,118 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-11 11:26:15,699 - INFO - Evaluating answer for session 1_1781166199, Q2
+2026-06-11 11:26:24,444 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-11 11:26:59,773 - INFO - Evaluating answer for session 1_1781166199, Q3
+2026-06-11 11:27:10,226 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-11 11:27:40,141 - INFO - Evaluating answer for session 1_1781166199, Q4
+2026-06-11 11:27:52,414 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-11 11:28:44,655 - INFO - Evaluating answer for session 1_1781166199, Q5
+2026-06-11 11:28:59,449 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-11 11:29:04,326 - INFO - Interview ended for session 1_1781166199. Score: 84.0
+2026-06-11 12:01:35,232 - INFO - Generating questions for df in dfdf
+2026-06-11 12:01:47,359 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-11 12:01:47,361 - INFO - Session 1_1781168507 created with 5 questions
+2026-06-11 12:15:28,531 - INFO - Generating questions for Keroles Melad in Software Engineer
+2026-06-11 12:15:44,815 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-11 12:15:44,816 - INFO - Session 1_1781169344 created with 5 questions
+2026-06-11 12:17:03,081 - INFO - Evaluating answer for session 1_1781169344, Q1
+2026-06-11 12:17:13,393 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-11 12:18:18,515 - INFO - Evaluating answer for session 1_1781169344, Q2
+2026-06-11 12:18:30,913 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-11 12:19:09,572 - INFO - Evaluating answer for session 1_1781169344, Q3
+2026-06-11 12:19:21,295 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-11 12:19:56,964 - INFO - Evaluating answer for session 1_1781169344, Q4
+2026-06-11 12:20:06,966 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-11 12:20:48,981 - INFO - Evaluating answer for session 1_1781169344, Q5
+2026-06-11 12:21:01,960 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-11 12:21:21,356 - INFO - Interview ended for session 1_1781169344. Score: 82.9
+2026-06-13 16:52:12,412 - WARNING - cv2/mediapipe not installed — camera analysis disabled
+2026-06-13 16:52:12,415 - WARNING - sounddevice/soundfile not installed — audio recording disabled
+2026-06-13 16:52:12,415 - INFO - whisper not installed — using text input from frontend
+2026-06-13 16:52:12,418 - INFO - 🚀 Starting Interview AI API on http://0.0.0.0:5003
+2026-06-13 16:52:12,555 - INFO - Serving on http://0.0.0.0:5003
+2026-06-17 21:56:12,271 - WARNING - cv2/mediapipe not installed — camera analysis disabled
+2026-06-17 21:56:12,273 - WARNING - sounddevice/soundfile not installed — audio recording disabled
+2026-06-17 21:56:12,273 - INFO - whisper not installed — using text input from frontend
+2026-06-17 21:56:12,276 - INFO - 🚀 Starting Interview AI API on http://0.0.0.0:5003
+2026-06-17 21:56:12,408 - INFO - Serving on http://0.0.0.0:5003
+2026-06-17 21:58:15,190 - INFO - Generating questions for sdsds in sdds
+2026-06-17 21:58:15,930 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 401 Unauthorized"
+2026-06-17 21:58:15,932 - ERROR - Error starting interview: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Cc9LxF9nBFjxfs3JsELyV'}
+2026-06-17 21:58:20,473 - INFO - Generating questions for sdsds in sdds
+2026-06-17 21:58:21,064 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 401 Unauthorized"
+2026-06-17 21:58:21,065 - ERROR - Error starting interview: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Cc9LxdSyZ1AU2KvfH3GeT'}
+2026-06-17 22:12:36,545 - INFO - Generating questions for dfd in dffd
+2026-06-17 22:12:37,339 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 401 Unauthorized"
+2026-06-17 22:12:37,343 - ERROR - Error starting interview: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Cc9N3k18KgfMwPZumKFVs'}
+2026-06-17 22:13:21,248 - WARNING - cv2/mediapipe not installed — camera analysis disabled
+2026-06-17 22:13:21,249 - WARNING - sounddevice/soundfile not installed — audio recording disabled
+2026-06-17 22:13:21,250 - INFO - whisper not installed — using text input from frontend
+2026-06-17 22:13:21,253 - INFO - 🚀 Starting Interview AI API on http://0.0.0.0:5003
+2026-06-17 22:13:21,348 - INFO - Serving on http://0.0.0.0:5003
+2026-06-17 22:14:56,859 - INFO - Generating questions for dcsd in sdsd
+2026-06-17 22:14:57,741 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 401 Unauthorized"
+2026-06-17 22:14:57,743 - ERROR - Error starting interview: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Cc9NE6EZv89CQxXqa9Q9J'}
+2026-06-17 22:18:27,197 - INFO - Generating questions for dfffdf in dfdf
+2026-06-17 22:18:27,978 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 401 Unauthorized"
+2026-06-17 22:18:27,980 - ERROR - Error starting interview: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Cc9NVbAY33TPWihwEuzJP'}
+2026-06-17 22:22:56,906 - WARNING - cv2/mediapipe not installed — camera analysis disabled
+2026-06-17 22:22:56,907 - WARNING - sounddevice/soundfile not installed — audio recording disabled
+2026-06-17 22:22:56,908 - INFO - whisper not installed — using text input from frontend
+2026-06-17 22:22:56,911 - INFO - 🚀 Starting Interview AI API on http://0.0.0.0:5003
+2026-06-17 22:22:57,016 - INFO - Serving on http://0.0.0.0:5003
+2026-06-17 22:23:10,447 - INFO - Generating questions for dfdfd in dfd
+2026-06-17 22:23:26,684 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-17 22:23:26,729 - INFO - Session 1_1781724206 created with 5 questions
+2026-06-17 22:41:19,353 - WARNING - cv2/mediapipe not installed — camera analysis disabled
+2026-06-17 22:41:19,354 - WARNING - sounddevice/soundfile not installed — audio recording disabled
+2026-06-17 22:41:19,355 - INFO - whisper not installed — using text input from frontend
+2026-06-17 22:41:19,357 - INFO - 🚀 Starting Interview AI API on http://0.0.0.0:5003
+2026-06-17 22:41:19,479 - INFO - Serving on http://0.0.0.0:5003
+2026-06-17 22:41:33,187 - INFO - Generating questions for dfdf in dfdf
+2026-06-17 22:41:45,272 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-17 22:41:45,312 - INFO - Session 1_1781725305 created with 5 questions
+2026-06-18 00:02:37,375 - INFO - Generating questions for eer in sdsds
+2026-06-18 00:02:47,817 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 00:02:47,820 - INFO - Session 1_1781730167 created with 5 questions
+2026-06-18 00:04:33,535 - INFO - Evaluating answer for session 1_1781730167, Q1
+2026-06-18 00:04:44,526 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 00:25:01,827 - INFO - Generating questions for sjdfj in sdfhj
+2026-06-18 00:25:15,660 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 00:25:15,662 - INFO - Session 1_1781731515 created with 5 questions
+2026-06-18 00:26:56,089 - WARNING - cv2/mediapipe not installed — camera analysis disabled
+2026-06-18 00:26:56,089 - WARNING - sounddevice/soundfile not installed — audio recording disabled
+2026-06-18 00:26:56,090 - INFO - whisper not installed — using text input from frontend
+2026-06-18 00:26:56,091 - INFO - 🚀 Starting Interview AI API on http://0.0.0.0:5003
+2026-06-18 00:26:56,152 - INFO - Serving on http://0.0.0.0:5003
+2026-06-18 00:27:13,470 - INFO - Generating questions for dfdsf in sdfss
+2026-06-18 00:27:24,160 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 00:27:24,182 - INFO - Session 1_1781731644 created with 5 questions
+2026-06-18 00:31:20,670 - INFO - Generating questions for dfdsf in sdfss
+2026-06-18 00:31:31,143 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 00:31:31,144 - INFO - Session 1_1781731891 created with 5 questions
+2026-06-18 00:32:40,246 - INFO - Generating questions for dsds in sdsds
+2026-06-18 00:32:53,179 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 00:32:53,180 - INFO - Session 1_1781731973 created with 5 questions
+2026-06-18 00:39:40,149 - INFO - Evaluating answer for session 1_1781731973, Q1
+2026-06-18 00:39:50,464 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 00:40:34,908 - INFO - Evaluating answer for session 1_1781731973, Q2
+2026-06-18 00:40:44,172 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 00:42:41,377 - INFO - Evaluating answer for session 1_1781731973, Q3
+2026-06-18 00:42:51,889 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 00:49:26,380 - INFO - Evaluating answer for session 1_1781731973, Q4
+2026-06-18 00:49:36,707 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 00:51:04,323 - INFO - Evaluating answer for session 1_1781731973, Q5
+2026-06-18 00:51:13,860 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 00:58:43,540 - INFO - Interview ended for session 1_1781731973. Score: 23.5
+2026-06-18 00:59:06,487 - INFO - Generating questions for ksdfkj in sjdhfjh
+2026-06-18 00:59:16,668 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 00:59:16,669 - INFO - Session 1_1781733556 created with 5 questions
+2026-06-18 01:09:40,908 - WARNING - cv2/mediapipe not installed — camera analysis disabled
+2026-06-18 01:09:40,908 - WARNING - sounddevice/soundfile not installed — audio recording disabled
+2026-06-18 01:09:40,909 - INFO - whisper not installed — using text input from frontend
+2026-06-18 01:09:40,911 - INFO - 🚀 Starting Interview AI API on http://0.0.0.0:5003
+2026-06-18 01:09:40,965 - INFO - Serving on http://0.0.0.0:5003
+2026-06-18 01:10:30,686 - INFO - Generating questions for يتابت in يةبتيابت
+2026-06-18 01:10:31,556 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 401 Unauthorized"
+2026-06-18 01:10:31,557 - ERROR - Error starting interview: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Cc9bcZBw4gHzbXZAtFa23'}
+2026-06-18 01:12:03,908 - WARNING - cv2/mediapipe not installed — camera analysis disabled
+2026-06-18 01:12:03,908 - WARNING - sounddevice/soundfile not installed — audio recording disabled
+2026-06-18 01:12:03,908 - INFO - whisper not installed — using text input from frontend
+2026-06-18 01:12:03,911 - INFO - 🚀 Starting Interview AI API on http://0.0.0.0:5003
+2026-06-18 01:12:03,963 - INFO - Serving on http://0.0.0.0:5003
+2026-06-18 01:12:27,612 - INFO - Generating questions for سييس in سيسي
+2026-06-18 01:12:45,749 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 01:12:45,767 - INFO - Session 1_1781734365 created with 5 questions
+2026-06-18 01:24:09,868 - WARNING - cv2/mediapipe not installed — camera analysis disabled
+2026-06-18 01:24:09,868 - WARNING - sounddevice/soundfile not installed — audio recording disabled
+2026-06-18 01:24:09,869 - INFO - whisper not installed — using text input from frontend
+2026-06-18 01:24:09,871 - INFO - 🚀 Starting Interview AI API on http://0.0.0.0:5003
+2026-06-18 01:24:09,941 - INFO - Serving on http://0.0.0.0:5003
+2026-06-18 01:24:45,256 - INFO - Generating questions for ddfdf in dfdfs
+2026-06-18 01:24:55,556 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 01:24:55,575 - INFO - Session 1_1781735095 created with 5 questions
+2026-06-18 01:25:48,079 - ERROR - Transcribe error: [WinError 2] The system cannot find the file specified
+2026-06-18 01:26:28,750 - ERROR - Transcribe error: [WinError 2] The system cannot find the file specified
+2026-06-18 01:28:12,706 - WARNING - cv2/mediapipe not installed — camera analysis disabled
+2026-06-18 01:28:12,706 - WARNING - sounddevice/soundfile not installed — audio recording disabled
+2026-06-18 01:28:12,706 - INFO - whisper not installed — using text input from frontend
+2026-06-18 01:28:12,709 - INFO - 🚀 Starting Interview AI API on http://0.0.0.0:5003
+2026-06-18 01:28:12,794 - INFO - Serving on http://0.0.0.0:5003
+2026-06-18 01:28:39,483 - INFO - Generating questions for sxcx in xccx
+2026-06-18 01:28:53,205 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 01:28:53,223 - INFO - Session 1_1781735333 created with 5 questions
+2026-06-18 01:29:07,909 - ERROR - Transcribe error: [WinError 2] The system cannot find the file specified
+2026-06-18 01:29:46,045 - INFO - Generating questions for dfdf in dff
+2026-06-18 01:29:59,241 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 01:29:59,242 - INFO - Session 1_1781735399 created with 5 questions
+2026-06-18 01:30:16,527 - ERROR - Transcribe error: [WinError 2] The system cannot find the file specified
+2026-06-18 01:34:05,285 - WARNING - cv2/mediapipe not installed — camera analysis disabled
+2026-06-18 01:34:05,285 - WARNING - sounddevice/soundfile not installed — audio recording disabled
+2026-06-18 01:34:05,286 - INFO - whisper not installed — using text input from frontend
+2026-06-18 01:34:05,288 - INFO - 🚀 Starting Interview AI API on http://0.0.0.0:5003
+2026-06-18 01:34:05,407 - INFO - Serving on http://0.0.0.0:5003
+2026-06-18 01:34:28,023 - INFO - Generating questions for fgfgfg in dgdgd
+2026-06-18 01:34:39,070 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 01:34:39,091 - INFO - Session 1_1781735679 created with 5 questions
+2026-06-18 01:35:54,005 - INFO - Evaluating answer for session 1_1781735679, Q1
+2026-06-18 01:36:02,941 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 01:41:15,919 - INFO - Interview ended for session 1_1781735679. Score: 41.0
+2026-06-18 02:02:55,115 - INFO - Generating questions for يب in يب
+2026-06-18 02:03:09,000 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 02:03:09,002 - INFO - Session 1_1781737389 created with 5 questions
+2026-06-18 02:07:51,029 - INFO - Generating questions for Keroles Melad in Software Engineer
+2026-06-18 02:08:08,833 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 02:08:08,836 - INFO - Session 1_1781737688 created with 5 questions
+2026-06-18 02:09:52,993 - INFO - Evaluating answer for session 1_1781737688, Q1
+2026-06-18 02:10:03,219 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 02:10:47,627 - INFO - Evaluating answer for session 1_1781737688, Q2
+2026-06-18 02:10:59,026 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 02:12:49,481 - INFO - Evaluating answer for session 1_1781737688, Q3
+2026-06-18 02:13:04,889 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 02:13:56,929 - INFO - Evaluating answer for session 1_1781737688, Q4
+2026-06-18 02:14:07,839 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 02:15:22,795 - INFO - Evaluating answer for session 1_1781737688, Q5
+2026-06-18 02:15:35,723 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-06-18 02:15:47,769 - INFO - Interview ended for session 1_1781737688. Score: 40.2

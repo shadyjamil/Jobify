@@ -1,0 +1,171 @@
+{
+  "candidate": "kero",
+  "field": "back",
+  "summary": {
+    "avg_correctness": 0.0,
+    "avg_field_relevance": 0.0,
+    "avg_stress": 15.0,
+    "avg_attention": 80.0,
+    "avg_teamwork": null,
+    "avg_positive_reactions": 0.0,
+    "avg_negative_reactions": 0.0,
+    "final_score": 28.8,
+    "verdict": "Weak — Not recommended"
+  },
+  "details": [
+    {
+      "question": "Explain the difference between SQL and NoSQL databases. When would you choose one over the other for a backend application?",
+      "answer": "sk sdjfl sdkjf sdfjlsd f sfdkjls",
+      "attention": 80,
+      "emotion": "surprise",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 0,
+        "field_relevance": 0,
+        "stress_assessment": "low - stress level at 15% is minimal, but this did not translate to a coherent answer; the low stress paradoxically indicates the candidate may not have understood the question's complexity or technical depth",
+        "face_language_assessment": "surprised expression suggests the candidate was caught off-guard by the question, possibly indicating unfamiliarity with fundamental database concepts; direct eye contact shows engagement but conflicts with the incoherent verbal response",
+        "reaction_assessment": "the surprise reaction combined with gibberish answer reveals a complete lack of confidence and technical knowledge in this area; the candidate appears to have attempted to mask their lack of understanding while maintaining composure through eye contact",
+        "teamwork_score": null,
+        "teamwork_notes": null,
+        "strengths": [
+          "Maintained direct eye contact despite difficulty",
+          "Low stress levels show composure under pressure"
+        ],
+        "improvements": [
+          "Must develop foundational knowledge of SQL and NoSQL databases",
+          "Should admit when unfamiliar with a topic rather than providing nonsensical responses",
+          "Needs to study core backend concepts including database types, ACID properties, schema design, and scalability patterns",
+          "Should prepare for fundamental technical questions before backend interviews"
+        ],
+        "brief_feedback": "The answer provided was completely incoherent and contained no relevant technical content. The candidate appears to lack basic understanding of database systems, which is fundamental for backend development. While body language showed composure, the surprised expression and meaningless response indicate significant knowledge gaps that must be addressed before pursuing backend roles.",
+        "stress_level": 15,
+        "question_type": "technical"
+      }
+    },
+    {
+      "question": "What is the purpose of an API Gateway in microservices architecture, and what problems does it solve?",
+      "answer": "dsjfh sdjf  sdjf h ksdjf sd hf skdfhksjdf sdkf",
+      "attention": 80,
+      "emotion": "surprise",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 0,
+        "field_relevance": 0,
+        "stress_assessment": "low - stress level at 15% is minimal, but paradoxically the answer quality is extremely poor, suggesting possible lack of knowledge rather than stress-induced performance issues",
+        "face_language_assessment": "surprise expression may indicate the candidate was caught off-guard by the question, possibly realizing they don't know the answer; direct eye contact maintained which shows engagement despite lack of knowledge",
+        "reaction_assessment": "the combination of surprise, maintained attention (80%), and gibberish response suggests the candidate may have been trying to mask their lack of knowledge; low stress indicates they either weren't aware of the severity of their poor answer or attempted to bluff through confidently",
+        "teamwork_score": null,
+        "teamwork_notes": null,
+        "strengths": [
+          "Maintained direct eye contact throughout the response",
+          "Low stress levels suggest composure under pressure"
+        ],
+        "improvements": [
+          "Study fundamental microservices architecture concepts including API Gateway patterns",
+          "Learn about cross-cutting concerns: authentication, authorization, rate limiting, and routing",
+          "Understand the single entry point pattern and service aggregation",
+          "If uncertain about an answer, acknowledge the knowledge gap rather than providing nonsensical responses",
+          "Research centralized management benefits in distributed systems"
+        ],
+        "brief_feedback": "The answer provided is completely incorrect and contains no relevant technical content. The response appears to be random characters with no mention of API Gateway concepts like routing, authentication, rate limiting, or single entry point. Despite good composure and eye contact, the candidate demonstrates no understanding of basic microservices architecture principles. Immediate study of fundamental distributed systems concepts is required.",
+        "stress_level": 15,
+        "question_type": "technical"
+      }
+    },
+    {
+      "question": "How would you optimize a slow database query? Walk me through your approach and the techniques you'd consider.",
+      "answer": "djf jhdfs dhsf sdjf  sdkhds f sdfj k d",
+      "attention": 80,
+      "emotion": "surprise",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 0,
+        "field_relevance": 0,
+        "stress_assessment": "low - 15% stress level suggests the candidate was relatively calm, but this did not translate into a coherent answer. The low stress combined with gibberish response may indicate lack of preparation or knowledge rather than nervousness",
+        "face_language_assessment": "surprise expression with direct eye contact is unusual - suggests the candidate may have been caught off-guard by the question or uncertain how to respond, yet maintained composure through eye contact",
+        "reaction_assessment": "the combination of surprise facial expression with 80% attention and direct eye contact reveals a disconnect between engagement and actual knowledge. The candidate appears attentive but unable to formulate a technical response, indicating possible lack of domain expertise",
+        "teamwork_score": null,
+        "teamwork_notes": null,
+        "strengths": [
+          "Maintained direct eye contact despite difficulty",
+          "Relatively low stress level shows composure under pressure"
+        ],
+        "improvements": [
+          "Failed to demonstrate any understanding of database query optimization concepts",
+          "Did not mention any expected keywords: indexing, execution plans, joins, caching, N+1 problems, etc.",
+          "Response was completely incoherent with no technical content",
+          "Should study fundamental database optimization techniques before technical interviews",
+          "Need to communicate clearly even when uncertain rather than providing nonsensical responses"
+        ],
+        "brief_feedback": "The candidate provided an entirely incoherent response with no technical content whatsoever. Despite maintaining composure and eye contact, they demonstrated zero knowledge of database query optimization fundamentals. This suggests either complete lack of preparation or insufficient technical background for this role. Immediate and substantial study of database concepts is required.",
+        "stress_level": 15,
+        "question_type": "technical"
+      }
+    },
+    {
+      "question": "Tell me about a time when you had to work with a difficult team member on a backend project. How did you handle the situation and what was the outcome?",
+      "answer": "djsfgh jdfshg df ghkdf g",
+      "attention": 80,
+      "emotion": "surprise",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 0,
+        "field_relevance": 0,
+        "stress_assessment": "low stress (15%), but answer quality is extremely poor - the response is incoherent gibberish with no meaningful content",
+        "face_language_assessment": "surprised expression suggests candidate may have been caught off-guard by the question or is uncertain how to respond; direct eye contact is positive but doesn't compensate for lack of substantive answer",
+        "reaction_assessment": "the combination of surprise and gibberish response reveals complete lack of preparation and possibly no relevant experience to draw from; 80% attention suggests engagement but inability to formulate coherent thoughts",
+        "teamwork_score": 0,
+        "teamwork_notes": "No evidence of teamwork ability demonstrated. Response contains zero behavioral indicators: no empathy shown, no communication strategies described, no problem-solving approach outlined, no concrete actions mentioned, and no reflection on lessons learned. Answer fails to address any aspect of working with difficult team members.",
+        "strengths": [
+          "Maintained direct eye contact during response",
+          "Low stress level indicates comfort in interview setting"
+        ],
+        "improvements": [
+          "Provide a complete, structured answer using the STAR method (Situation, Task, Action, Result)",
+          "Prepare real examples of team conflicts and resolutions from past experience",
+          "Demonstrate conflict resolution skills with specific examples of empathy, communication, and problem-solving",
+          "Practice articulating interpersonal situations clearly and professionally",
+          "If lacking experience, acknowledge it honestly and describe how you would approach such situations"
+        ],
+        "brief_feedback": "The response is completely inadequate - incoherent text with no meaningful content. For behavioral questions about teamwork and conflict resolution, you must provide specific real examples demonstrating how you've handled difficult interpersonal situations, what actions you took, and what you learned. This answer provides zero evidence of collaboration skills or professional experience.",
+        "stress_level": 15,
+        "question_type": "behavioral"
+      }
+    },
+    {
+      "question": "Describe a situation where you were facing a critical production issue with tight deadlines. How did you prioritize and manage the pressure while keeping stakeholders informed?",
+      "answer": "sjdfh sjdfh g skfd g s dfkgkjgds",
+      "attention": 80,
+      "emotion": "surprise",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 0,
+        "field_relevance": 0,
+        "stress_assessment": "low stress (15%) but answer quality is completely inadequate - response appears to be random keystrokes rather than coherent content",
+        "face_language_assessment": "surprise expression combined with direct eye contact suggests candidate may have been caught off-guard by the question or experienced technical difficulties; the surprised look is inconsistent with a prepared, thoughtful response",
+        "reaction_assessment": "the combination of surprise, direct eye contact, and gibberish answer reveals complete lack of preparation and zero confidence in addressing behavioral questions; direct eye contact may indicate confusion or an attempt to mask unpreparedness",
+        "teamwork_score": 0,
+        "teamwork_notes": "No evidence of teamwork understanding or experience provided. Answer contains no mention of collaboration, stakeholder management, team involvement, or communication strategies that would be essential in a crisis scenario.",
+        "strengths": [
+          "Maintained relatively high attention level (80%)",
+          "Low stress level indicates composure under interview pressure"
+        ],
+        "improvements": [
+          "Must provide coherent, structured answers using real examples from professional experience",
+          "Should prepare STAR method responses (Situation, Task, Action, Result) for behavioral questions",
+          "Need to demonstrate crisis management experience with concrete examples of prioritization and stakeholder communication",
+          "Should practice articulating problem-solving approaches under pressure",
+          "Must show evidence of professional experience managing production issues"
+        ],
+        "brief_feedback": "The response is completely inadequate and appears to be random characters rather than a meaningful answer. For behavioral questions about crisis management, you must provide specific, structured examples from your experience showing how you prioritized tasks, managed pressure, and communicated with stakeholders. Prepare real scenarios using the STAR method before the interview.",
+        "stress_level": 15,
+        "question_type": "behavioral"
+      }
+    }
+  ]
+}

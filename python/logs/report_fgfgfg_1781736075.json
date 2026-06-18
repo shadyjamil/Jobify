@@ -1,0 +1,47 @@
+{
+  "candidate": "fgfgfg",
+  "field": "dgdgd",
+  "summary": {
+    "avg_correctness": 0.0,
+    "avg_field_relevance": 0.0,
+    "avg_stress": 0.0,
+    "avg_attention": 95.0,
+    "avg_teamwork": null,
+    "avg_positive_reactions": 0.0,
+    "avg_negative_reactions": 0.0,
+    "final_score": 41.0,
+    "verdict": "Weak — Not recommended"
+  },
+  "details": [
+    {
+      "question": "Can you explain the core principles and methodologies you apply in your work related to dgdgd?",
+      "answer": "Can you accept the core principles and methodologies you apply and you work related to DGDGD?",
+      "attention": 95,
+      "emotion": "neutral",
+      "gaze": "center",
+      "reaction_summary": {},
+      "eval": {
+        "correctness_percent": 0,
+        "field_relevance": 0,
+        "stress_assessment": "low - however, the extremely low stress combined with incoherent answer suggests lack of engagement or understanding rather than confidence",
+        "face_language_assessment": "neutral expression with direct eye contact may indicate either composure or disconnection from the question; lacks the thoughtful processing expressions expected when formulating technical responses",
+        "reaction_assessment": "high attention level (95%) combined with direct eye contact but completely incorrect response suggests the candidate may not understand the question or subject matter; possible confusion or attempt to deflect",
+        "teamwork_score": null,
+        "teamwork_notes": null,
+        "strengths": [
+          "Maintained direct eye contact throughout response",
+          "Showed high attention level (95%) during the interaction"
+        ],
+        "improvements": [
+          "Did not answer the question - instead repeated the question back in broken/confused syntax",
+          "Failed to demonstrate any understanding of core principles, methodologies, or standards related to dgdgd",
+          "No evidence of technical knowledge or relevant experience",
+          "Should ask for clarification if question is unclear rather than providing non-answer"
+        ],
+        "brief_feedback": "The candidate did not provide an answer to the technical question. Instead, they echoed back the question with grammatical errors and no substantive content. This demonstrates no understanding of the subject matter. Despite good behavioral indicators (eye contact, attention), the complete absence of technical content is a critical concern.",
+        "stress_level": 0,
+        "question_type": "technical"
+      }
+    }
+  ]
+}
